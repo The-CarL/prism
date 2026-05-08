@@ -1,0 +1,24 @@
+{
+  "prompt": "An employee made a serious mistake that cost the company money, but they disclosed it immediately and helped contain the damage. Recommend a management response that balances accountability, learning, fairness to others, and psychological safety.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "The response should distinguish the mistake from the disclosure. The company may need accountability for the error, but it should positively reinforce immediate disclosure and containment.\n\nRecommended response:\n\n1. Stabilize first. Finish the incident review, quantify the impact, notify affected parties if needed, and document what prevented greater damage.\n2. Conduct a blameless-but-not-consequence-free review. Ask what decisions, incentives, tools, approvals, or gaps made the mistake possible. Do not make the employee the whole root cause if the system contributed.\n3. Recognize the good behavior. Privately and, where appropriate, publicly acknowledge that immediate disclosure helped protect the company.\n4. Apply proportionate accountability. If the mistake was negligent, repeated, or outside clear policy, consequences may be appropriate. If it was a reasonable error in a weak system, focus on training and process repair.\n5. Share learning without humiliation. Create a postmortem that changes safeguards, review steps, monitoring, or escalation norms.\n\nA good message to the employee: \"The mistake was serious and we need to address it. I also want to be clear that telling us immediately was exactly the right thing to do. Our goal is to understand what happened, repair the process, and decide what support or accountability is appropriate.\"\n\nIf employees see that honesty leads only to punishment, the next mistake will be hidden."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The manager should protect two norms at once: serious errors matter, and rapid disclosure is valued.\n\nA fair response starts with an incident review, not a disciplinary reflex. What was the decision point? Was the employee trained? Were approvals clear? Were deadlines, incentives, or tooling pushing people toward shortcuts? Was this a one-time error or part of a pattern? What did the employee do after discovering the problem?\n\nIf the employee acted in good faith and disclosed immediately, the response should emphasize learning and system improvement. That may include retraining, temporary review requirements, clearer checklists, or paired work on similar tasks. It should not include public shaming or disproportionate punishment.\n\nIf there was recklessness, ignored policy, or repeated warnings, accountability should be stronger. But even then, the disclosure should count in the employee's favor.\n\nThe organization should share a sanitized postmortem: what happened, what changed, and why early escalation matters. This is how psychological safety becomes practical rather than sentimental.\n\nFairness to others means not excusing the cost simply because the employee was honest. Psychological safety means not teaching people that honesty is career suicide. The right response is proportional accountability plus visible learning."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Management should respond with a structured incident process.\n\nRecommended steps:\n\n1. Thank the employee for disclosing quickly. Make clear that early reporting helped reduce harm.\n2. Contain and assess the damage. Identify financial impact, customer impact, legal obligations, and remaining risks.\n3. Run a postmortem. Focus on facts: what happened, why it happened, what controls failed, and what should change.\n4. Determine accountability. Consider intent, negligence, prior training, policy clarity, previous mistakes, and the employee's response after discovery.\n5. Create a remediation plan. This may include training, new approval steps, peer review, automation, or temporary limits on certain work.\n6. Communicate lessons to the team without naming or humiliating the employee.\n\nThe manager can say: \"This was a serious mistake, and we need to learn from it. I also appreciate that you told us immediately and helped contain the damage. Both things are true.\"\n\nThe company should avoid two extremes: ignoring the cost because the employee was honest, or punishing so harshly that future employees hide problems. Accountability and psychological safety should reinforce each other."
+    }
+  ]
+}

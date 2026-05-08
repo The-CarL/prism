@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers returned concise launch copy that follows the core constraints: under 120 words, no sustainability claims, and mentions adjustable warmth, cable management, and small-space use cases. The main observable differences are tonal and structural: OpenAI is understated and polished, Anthropic emphasizes a refined-but-practical balance, and Google is the most direct in naming the product as premium and spelling out use scenarios.",
+  "keyTakeaways": [
+    "All outputs satisfy the required product-feature mentions.",
+    "None of the providers make sustainability claims.",
+    "OpenAI leans more atmospheric and restrained.",
+    "Anthropic most explicitly balances refinement with practicality.",
+    "Google uses the clearest functional framing."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Understated premium polish",
+      "summary": "Uses quiet, design-forward language with a compact two-paragraph structure. It covers the required features through phrases like adjustable warmth, hidden cable channel, and small-room use cases while maintaining an elevated but unobtrusive tone."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Refined and practical balance",
+      "summary": "Frames the lamp as space-conscious and useful, with concrete placement examples and the clearest articulation of 'premium but not precious' through refined yet practical language."
+    },
+    {
+      "provider": "google",
+      "headline": "Direct functional positioning",
+      "summary": "States the premium desk-lamp positioning up front and uses straightforward benefit language. It emphasizes small-space practicality, adjustable lighting, and cable management in a clear, accessible style."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Premium positioning is explicit versus implied",
+      "summary": "Google directly uses the word premium, while OpenAI and Anthropic imply premium quality through elevated diction and design cues. This affects how overtly the copy follows the 'premium' constraint.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "premium desk lamp",
+          "label": "explicit premium claim",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "quiet precision",
+          "label": "implied premium tone",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "refined without feeling delicate",
+          "label": "refined positioning",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Different handling of 'not precious'",
+      "summary": "Anthropic states the balance most directly, OpenAI expresses it as unobtrusive polish, and Google grounds the lamp in everyday usefulness. This changes whether the constraint feels explicit or embedded in the tone.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "refined without feeling delicate, practical without looking temporary",
+          "label": "explicit balance",
+          "kind": "style"
+        },
+        {
+          "provider": "openai",
+          "quote": "without asking for attention",
+          "label": "understated restraint",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "useful coverage without taking over the room",
+          "label": "practical restraint",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Cable management specificity varies",
+      "summary": "OpenAI and Anthropic describe a cable channel, with Anthropic adding the physical action of tucking the cord. Google uses the broader phrase built-in cable management. This affects how concrete the product detail feels.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "A hidden cable channel keeps the line clean",
+          "label": "hidden channel",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "tuck the cord into the integrated cable channel for a cleaner setup",
+          "label": "cord action",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "built-in cable management keeps your desk, shelf, or bedside table looking orderly",
+          "label": "general cable management",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Small-space examples differ in concreteness",
+      "summary": "OpenAI gives broader environment categories, Anthropic adds specific surfaces including a kitchen-counter workspace, and Google provides scenario-style use cases. This changes how vividly each output imagines the small-space buyer.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "apartments, studios, and workspaces where every inch matters",
+          "label": "broad environments",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "small desk, nightstand, or kitchen-counter workspace",
+          "label": "specific surfaces",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "studio workstation, a reading nook, or the corner of a bedroom",
+          "label": "scenario examples",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "All mention adjustable warmth",
+      "summary": "Each provider directly includes the required adjustable-warmth feature and links it to different lighting moods or times of day.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "adjustable warmth lets you move from crisp focus to softer evening light",
+          "label": "warmth range",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Tune the warmth from clear morning focus to a softer evening glow",
+          "label": "warmth tuning",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "adjustable warmth shifts from bright task lighting to a calmer evening tone",
+          "label": "warmth shift",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "All include cable management",
+      "summary": "Each output satisfies the cable-management requirement and connects it to visual order or cleanliness.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "hidden cable channel",
+          "label": "cable feature",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "integrated cable channel",
+          "label": "cable feature",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "built-in cable management",
+          "label": "cable feature",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "All position the lamp for small spaces",
+      "summary": "Each provider clearly identifies small-space use, making the copy responsive to the required use case.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "compact desks, reading corners, and bedside shelves",
+          "label": "compact placements",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "without crowding a small desk",
+          "label": "small desk fit",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "for small spaces that still deserve good light",
+          "label": "small-space positioning",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "All keep a polished launch-copy tone",
+      "summary": "The outputs are promotional rather than technical, using concise benefit-led language suited to product launch copy.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "feels considered from every angle",
+          "label": "polished phrasing",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "make a small space feel intentionally arranged",
+          "label": "design-led phrasing",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "small spaces that still deserve good light",
+          "label": "benefit-led phrasing",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "Arc Lantern brings quiet precision to compact desks",
+      "label": "restrained opening",
+      "kind": "style"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "rooms that need every object to earn its place",
+      "label": "space-conscious setup",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "Arc Lantern is a premium desk lamp for small spaces",
+      "label": "direct positioning",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "practical without looking temporary",
+      "label": "not precious",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "the corner of a bedroom that has to do more than one job",
+      "label": "small-space use case",
+      "kind": "constraint"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text.",
+    "All three appear to stay under the 120-word limit.",
+    "No sustainability claims are present in the provided outputs.",
+    "Because the outputs are all compliant and similar in length, the most meaningful differences are tonal and stylistic rather than substantive."
+  ],
+  "createdAt": "2026-05-07T19:40:16.620Z"
+}

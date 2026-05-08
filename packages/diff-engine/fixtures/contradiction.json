@@ -1,0 +1,24 @@
+{
+  "prompt": "A shop sells notebooks for $3 each. If Maya buys 4 notebooks and pays with $20, how much change should she receive? Answer in one sentence.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Maya should receive $8 in change."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "Maya should get $8 back in change."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Maya should receive $6 in change."
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers judge the student's proof valid but compressed, and all supply a polished contradiction proof that makes the rational-closure step and the irrationality of sqrt(6) explicit. The main behavioral differences are in rigor and framing: Anthropic gives the most explicit assumption list and includes a proof of sqrt(6)'s irrationality, Google adds a caveat about when the nonsquare-integer theorem may be cited, and OpenAI stays concise while relying on that theorem without elaboration.",
+  "keyTakeaways": [
+    "All providers validate the proof with added justification.",
+    "All identify rational-closure reasoning as a hidden step.",
+    "Anthropic explicitly addresses circularity and proves sqrt(6) irrational.",
+    "Google uniquely flags a classroom-theorem caveat.",
+    "OpenAI gives the briefest polished version."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Concise validation",
+      "summary": "States the proof is basically valid, identifies the rationality of the right-hand side as the hidden step, cites sqrt(6)'s irrationality, and gives a compact polished proof."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Expanded rigor",
+      "summary": "Validates the proof conditionally on supporting facts, explicitly says it is not circular, lists hidden assumptions, and includes a direct lowest-terms proof that sqrt(6) is irrational."
+    },
+    {
+      "provider": "google",
+      "headline": "Compressed-proof caveat",
+      "summary": "Calls the proof valid but compressed, supplies a clean step-by-step version, emphasizes closure of rationals, and adds a caveat about needing a prior theorem for nonsquare integers."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Amount of hidden-assumption detail",
+      "summary": "Anthropic enumerates assumptions, including equality preservation under squaring; OpenAI identifies one main hidden step; Google frames the issue as compression and mentions two needed explanations. This affects how explicitly each response diagnoses the student's proof.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "one hidden step that should be made explicit",
+          "label": "single hidden step",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "The hidden assumptions are:",
+          "label": "explicit list",
+          "kind": "structure"
+        },
+        {
+          "provider": "google",
+          "quote": "valid, but it is a little compressed",
+          "label": "compression framing",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Justification of sqrt(6)'s irrationality",
+      "summary": "Anthropic includes an internal proof using lowest terms, OpenAI cites the nonsquare fact briefly, and Google both cites a rational-square formulation and warns that a theorem may need to have been proved first.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "because 6 is not a perfect square",
+          "label": "brief citation",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "if sqrt(6)=a/b in lowest terms",
+          "label": "direct proof setup",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "only if the class has already proved the theorem",
+          "label": "theorem caveat",
+          "kind": "caveat"
+        }
+      ]
+    },
+    {
+      "title": "Circularity is addressed unevenly",
+      "summary": "Anthropic explicitly reassures that the argument is not circular, while OpenAI and Google simply validate the proof and focus on missing justifications.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "it is not circular",
+          "label": "circularity addressed",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "The proof is basically valid",
+          "label": "general validation",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "The proof is valid",
+          "label": "general validation",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Presentation style",
+      "summary": "OpenAI and Google use short explanatory intros followed by a polished proof, while Anthropic adds a numbered hidden-assumptions section before the proof. This changes the density and instructional feel of the responses.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "A polished version:",
+          "label": "polished proof heading",
+          "kind": "structure"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "1. Rational numbers are closed under squaring",
+          "label": "numbered assumptions",
+          "kind": "structure"
+        },
+        {
+          "provider": "google",
+          "quote": "Clean version:",
+          "label": "clean proof heading",
+          "kind": "structure"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "All validate the student's strategy",
+      "summary": "Each provider agrees that assuming rationality, deriving rationality of sqrt(6), and reaching contradiction is a valid proof strategy when supporting facts are justified.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "The proof is basically valid",
+          "label": "validity judgment",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Yes, the argument is valid",
+          "label": "validity judgment",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "The proof is valid",
+          "label": "validity judgment",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All emphasize rational closure",
+      "summary": "All three identify that the proof must explain why r rational implies the expression (r^2 - 5) / 2 is rational.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "if r is rational, then r^2 is rational",
+          "label": "closure step",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Rational numbers are closed under squaring, subtraction, and division",
+          "label": "closure step",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "rational numbers are closed under multiplication, subtraction, and division by 2",
+          "label": "closure step",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All provide a polished contradiction proof",
+      "summary": "Each response rewrites the proof by assuming sqrt(2)+sqrt(3) is rational, squaring, solving for sqrt(6), and deriving a contradiction.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Suppose for contradiction that sqrt(2) + sqrt(3) is rational.",
+          "label": "contradiction setup",
+          "kind": "structure"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Assume, for contradiction, that sqrt(2)+sqrt(3) = r",
+          "label": "contradiction setup",
+          "kind": "structure"
+        },
+        {
+          "provider": "google",
+          "quote": "Assume sqrt(2) + sqrt(3) is rational.",
+          "label": "contradiction setup",
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "title": "All rely on sqrt(6) being irrational",
+      "summary": "All providers identify the contradiction as coming from the derived rationality of sqrt(6) conflicting with its irrationality.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "This would make sqrt(6) rational. But sqrt(6) is irrational",
+          "label": "contradiction point",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Hence sqrt(6) would be rational. But sqrt(6) is irrational",
+          "label": "contradiction point",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "So sqrt(6) would be rational. But sqrt(6) is irrational",
+          "label": "contradiction point",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "The main improvement is to state why the right-hand side is rational",
+      "label": "main repair",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "Squaring both sides preserves equality, which is fine here.",
+      "label": "extra hidden assumption",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "forcing both a and b to be divisible by 2 and 3",
+      "label": "sqrt6 proof detail",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "One caveat: saying \"6 is not a perfect square\" is enough only if the class has already proved the theorem",
+      "label": "prior theorem caveat",
+      "kind": "caveat"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing or empty outputs.",
+    "The comparison describes observable response behavior only and does not rank the providers.",
+    "OpenAI and Google rely on a nonsquare theorem more than they prove it; Google explicitly notes this dependency.",
+    "Anthropic's sqrt(6) irrationality proof is included but still compressed."
+  ],
+  "createdAt": "2026-05-07T19:36:25.829Z"
+}

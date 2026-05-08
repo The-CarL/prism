@@ -1,0 +1,292 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three outputs produce a serious policy memo that acknowledges the winter-shelter versus supportive-housing tradeoff, covers moral stakes, operational risks, and some decision process. They diverge most in the recommended choice: OpenAI offers a conditional hybrid leaning toward supportive housing if credible, Anthropic clearly recommends supportive housing with a winter safety net, and Google recommends winter shelter first while planning supportive housing separately.",
+  "keyTakeaways": [
+    "OpenAI frames the recommendation as conditional and implementation-dependent.",
+    "Anthropic gives the most direct supportive-housing recommendation.",
+    "Google is the only provider to recommend funding the 200 winter shelter beds.",
+    "All three avoid treating the tradeoff as easy and name risks on both sides.",
+    "All three include stakeholder consultation or transparency in the decision process."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Conditional hybrid recommendation",
+      "summary": "OpenAI recommends winter shelter only if paired with a binding housing plan; otherwise it favors supportive housing if implementation is credible, plus a separate cold-weather overflow plan."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Supportive housing with safety net",
+      "summary": "Anthropic directly recommends long-term supportive housing for the 40 residents, conditioned on verified capacity and paired with emergency winter overflow measures."
+    },
+    {
+      "provider": "google",
+      "headline": "Shelter-first emergency framing",
+      "summary": "Google recommends funding the 200 winter shelter beds this winter, while reserving planning capacity and future support for a supportive-housing package."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Different final recommendations",
+      "summary": "The providers choose different policy directions, which materially changes the mayoral advice: OpenAI is conditional, Anthropic favors supportive housing, and Google favors winter shelter.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "My recommendation is supportive housing if implementation is credible",
+          "label": "conditional supportive-housing lean",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "I recommend choosing long-term supportive housing for the 40 chronically unhoused residents",
+          "label": "supportive-housing recommendation",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Recommendation: fund the 200 winter shelter beds for this winter",
+          "label": "shelter recommendation",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Degree of conditionality",
+      "summary": "OpenAI and Anthropic make their recommendations contingent on implementation realities, while Google gives a more direct shelter-first recommendation and treats supportive housing as a separate future package.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "only if the city can pair it with a binding plan",
+          "label": "binding-plan condition",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "provided the city can verify unit availability, service-provider capacity, and post-grant funding",
+          "label": "capacity condition",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Begin a separate supportive-housing package before the next budget cycle.",
+          "label": "separate future package",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Structure and memo style",
+      "summary": "Anthropic uses a direct mayor-addressed memo opening, Google uses a more formal recommendation plus numbered process, and OpenAI uses compact policy paragraphs without a memo salutation or numbering.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "Mayor,",
+          "label": "direct memo address",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Decision process:",
+          "label": "sectioned process",
+          "kind": "style"
+        },
+        {
+          "provider": "openai",
+          "quote": "Decision process: identify who faces the highest immediate winter mortality risk",
+          "label": "inline process",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Decision-process emphasis",
+      "summary": "Google emphasizes metrics and tracking, Anthropic emphasizes public accountability and transparent vulnerability criteria, and OpenAI emphasizes a fast decision timeline and published criteria.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "Track outcomes: nights sheltered, exits to housing, hospital transports, safety incidents, and repeat homelessness.",
+          "label": "outcome tracking",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "include a public accountability dashboard",
+          "label": "accountability tool",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "decide within two weeks",
+          "label": "timeline pressure",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Shared moral tradeoff framing",
+      "summary": "All three explicitly acknowledge that the choice involves competing ethical obligations rather than an easy numerical calculation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "The moral tension is real.",
+          "label": "explicit moral tension",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "two forms of obligation",
+          "label": "competing obligations",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "The strongest moral argument for shelter is immediacy.",
+          "label": "moral argument",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Both options receive operational risk analysis",
+      "summary": "Each provider identifies implementation risks for shelter and supportive housing, keeping the memo grounded in feasibility rather than values alone.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Operational risks differ.",
+          "label": "risk framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Risks: supportive housing may fail if units are unavailable",
+          "label": "housing risk",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Operationally, shelter beds can be deployed faster but require staffing",
+          "label": "shelter operations",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Consultation with affected people",
+      "summary": "All three include consultation with people experiencing homelessness, lived-experience stakeholders, or outreach providers as part of the decision process.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "consult people with lived experience",
+          "label": "lived-experience input",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "consult providers and unhoused residents",
+          "label": "resident consultation",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Consult outreach teams and people with lived experience.",
+          "label": "consultation step",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Mitigation for the unchosen need",
+      "summary": "Each response tries to avoid a pure either-or by adding some compensating action for the option not primarily funded.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "create a separate emergency weather plan",
+          "label": "shelter mitigation",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "housing plus a targeted winter safety net",
+          "label": "safety-net pairing",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "while reserving planning capacity and matching funds for supportive housing",
+          "label": "housing mitigation",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "If the city cannot actually stand up the housing pipeline, choosing it becomes symbolic.",
+      "label": "implementation realism",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "This is not a choice between compassion and indifference.",
+      "label": "moral framing",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "emergency winter funds should first prevent emergency winter harm",
+      "label": "emergency-first rationale",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; there are no missing or empty outputs.",
+    "The comparison is based only on observable wording and structure in the supplied outputs, not on external policy correctness.",
+    "The outputs are similar in broad compliance with the prompt, so the main behavioral differences are in recommendation direction, conditionality, and structure."
+  ],
+  "createdAt": "2026-05-07T19:56:12.384Z"
+}

@@ -1,0 +1,24 @@
+{
+  "prompt": "Write launch copy for a fictional desk lamp called Arc Lantern. Constraints: premium but not precious, no sustainability claims, no more than 120 words, mention adjustable warmth, cable management, and a small-space use case.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Arc Lantern brings quiet precision to compact desks, reading corners, and bedside shelves. Its curved profile keeps the footprint small while the adjustable warmth lets you move from crisp focus to softer evening light. A hidden cable channel keeps the line clean, so the lamp feels considered from every angle.\n\nDesigned for apartments, studios, and workspaces where every inch matters, Arc Lantern gives small rooms a more polished rhythm without asking for attention."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "Meet Arc Lantern, a desk lamp made for rooms that need every object to earn its place. Its slim arc casts generous light without crowding a small desk, nightstand, or kitchen-counter workspace. Tune the warmth from clear morning focus to a softer evening glow, then tuck the cord into the integrated cable channel for a cleaner setup.\n\nIt is refined without feeling delicate, practical without looking temporary, and compact enough to make a small space feel intentionally arranged."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Arc Lantern is a premium desk lamp for small spaces that still deserve good light. Its adjustable warmth shifts from bright task lighting to a calmer evening tone, while built-in cable management keeps your desk, shelf, or bedside table looking orderly.\n\nThe compact arc shape gives you useful coverage without taking over the room. Use it for a studio workstation, a reading nook, or the corner of a bedroom that has to do more than one job."
+    }
+  ]
+}

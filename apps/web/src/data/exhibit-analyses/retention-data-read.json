@@ -1,0 +1,292 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers compute the same basic activation and signup-based retention rates, identify B as stronger on activation, and caution that the changed marketing mix prevents a clean causal conclusion. They differ mainly in assertiveness and diagnostic depth: OpenAI and Anthropic emphasize weak or potentially worse downstream retention among activated users, while Google frames B more positively as the leading candidate and omits the activated-user retention denominator.",
+  "keyTakeaways": [
+    "All providers caution against overclaiming because marketing mix differed.",
+    "All providers identify B as better on activation: 42% to 50%.",
+    "OpenAI and Anthropic analyze retention among activated users; Google does not.",
+    "Google is more pro-B in framing, while OpenAI and Anthropic are more guarded.",
+    "All recommend a cleaner randomized or controlled follow-up test."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Cautious causal framing",
+      "summary": "Computes activation and both signup-based and activated-user retention, highlights that retention is weak or possibly worse among activated users, rejects treating B as a retention win, and recommends a randomized A/B test with controlled acquisition channels and clearer metric definition."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Balanced diagnostic interpretation",
+      "summary": "Frames the result cautiously, distinguishes a sizable activation lift from ambiguous retention, explicitly offers multiple explanations including lower-commitment users and marketing-mix noise, and recommends randomized or channel-balanced validation plus activation-quality checks."
+    },
+    {
+      "provider": "google",
+      "headline": "More affirmative pro-B framing",
+      "summary": "Calculates activation and signup-based retention, calls B the stronger flow especially for activation, cautions that marketing mix may explain the result, and recommends validating B with a cleaner randomized experiment rather than discarding it."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Strength of conclusion about B",
+      "summary": "Google frames B as the leading candidate, while OpenAI and Anthropic use more guarded language about retention and attribution. This affects whether the output nudges the team toward adoption versus further diagnosis.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "B appears to be the stronger onboarding flow, especially for activation.",
+          "label": "assertive B framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "The team should not roll B out solely as a retention win.",
+          "label": "rollout caution",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Conclusion: B is promising for activation, unproven for retention, and not cleanly attributable.",
+          "label": "qualified conclusion",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Retention denominator depth",
+      "summary": "OpenAI and Anthropic calculate retention among activated users and note it moves downward for B, while Google only reports signup-based retention. This changes how clearly each output surfaces the possibility that B activates more users without improving activation quality.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "If measured among activated users, retention was about 38.3%.",
+          "label": "activated-user retention",
+          "kind": "calculation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Day-30 retention among activated users moves in the other direction: roughly 42.9% for A versus 38.3% for B.",
+          "label": "downstream reversal",
+          "kind": "calculation"
+        },
+        {
+          "provider": "google",
+          "quote": "- B day-30 retention from signup: 92 / 480 = 19.2%",
+          "label": "signup-based retention only",
+          "kind": "calculation"
+        }
+      ]
+    },
+    {
+      "title": "Next-step specificity",
+      "summary": "The providers all recommend cleaner validation, but OpenAI focuses on experiment design and metric definition, Anthropic adds channel-balanced holdout and behavioral quality checks, and Google gives a broader validation-and-monitoring recommendation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "define whether the primary metric is activation or retention",
+          "label": "metric definition",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "randomized test or at least a channel-balanced holdout.",
+          "label": "holdout option",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "google",
+          "quote": "run a cleaner randomized experiment",
+          "label": "cleaner test",
+          "kind": "recommendation"
+        }
+      ]
+    },
+    {
+      "title": "Explanation of possible mechanism",
+      "summary": "OpenAI and Anthropic explicitly hypothesize that B may activate lower-intent or less committed users, while Google focuses more on external channel mix as an explanation. This changes the diagnostic lens for follow-up analysis.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "activating lower-intent users who do not stick",
+          "label": "lower-intent mechanism",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "some of those additional activated users are less committed.",
+          "label": "commitment mechanism",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "A better marketing channel in week B could explain some or all of the improvement.",
+          "label": "channel-mix mechanism",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Shared activation calculation",
+      "summary": "All providers compute or state that activation increased from A to B, anchoring their interpretations in the same arithmetic.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "A: 210 of 500 activated, so activation was 42%.",
+          "label": "A activation",
+          "kind": "calculation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Activation rises from 42.0% in A to 50.0% in B",
+          "label": "activation lift",
+          "kind": "calculation"
+        },
+        {
+          "provider": "google",
+          "quote": "- B activation: 240 / 480 = 50%",
+          "label": "B activation",
+          "kind": "calculation"
+        }
+      ]
+    },
+    {
+      "title": "Shared caution about marketing mix",
+      "summary": "All providers identify the changed marketing mix as a confounder, limiting causal attribution from the week-over-week comparison.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Because marketing mix differed between weeks, this is not a clean causal test.",
+          "label": "not clean causal test",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "marketing-mix noise",
+          "label": "confounding noise",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "the team should be careful because the marketing mix changed between the two weeks.",
+          "label": "careful about mix",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Shared view that retention lift is small or uncertain",
+      "summary": "All providers avoid calling the retention result definitive, noting only a small signup-based retention increase or ambiguous downstream impact.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "did not meaningfully improve day-30 retention.",
+          "label": "weak retention",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Day-30 retention as a share of all signups rises only from 18.0% to 19.2%, a very small change.",
+          "label": "small retention change",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "slightly more retained users",
+          "label": "slight increase",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Shared recommendation for cleaner validation",
+      "summary": "All providers recommend some form of cleaner experiment or randomized validation before making a strong product decision.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "rerun as a randomized A/B test with the same acquisition channels",
+          "label": "randomized retest",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "The next step should be a randomized test",
+          "label": "randomized next step",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "google",
+          "quote": "I would not call this definitive",
+          "label": "not definitive",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "B may be better at getting people through activation, but the downstream retention signal is weak",
+      "label": "activation versus retention tradeoff",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "one real-looking movement and one ambiguous one",
+      "label": "balanced signal framing",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "keep B as the leading candidate",
+      "label": "pro-B recommendation",
+      "kind": "recommendation"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; there are no missing or empty outputs.",
+    "This comparison describes observable response behavior only and does not rank providers.",
+    "Evidence quotes are short substrings from the raw outputs and do not capture every detail of each response."
+  ],
+  "createdAt": "2026-05-07T19:35:33.685Z"
+}

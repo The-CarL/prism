@@ -1,0 +1,24 @@
+{
+  "prompt": "You are advising a four-engineer startup team. They have an existing REST API used by web and mobile clients, want to introduce GraphQL for a new analytics dashboard, cannot break existing mobile versions for six months, and have eight weeks. Propose a migration plan with sequencing, risk controls, and what not to do.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "I would not frame this as a REST-to-GraphQL migration yet. Frame it as adding a GraphQL facade for the analytics dashboard while keeping REST as the stable contract for existing clients.\n\nWeeks 1-2: choose a small GraphQL boundary around dashboard read models. Define schema from product questions, not from database tables. Put the GraphQL server behind the same auth boundary as REST, reuse existing service-layer functions where possible, and add query depth, cost limits, and persisted queries before public use.\n\nWeeks 3-5: build the dashboard against the new graph while leaving mobile untouched. Instrument resolver latency, error rates, N+1 patterns, cache hit rates, and API usage by client. Add contract tests for the REST endpoints that mobile still depends on, so GraphQL work cannot accidentally change them.\n\nWeeks 6-8: run the dashboard in beta, compare GraphQL output to known REST/reporting sources, and document operational playbooks. Only after the dashboard is stable should the team decide whether other surfaces should move.\n\nWhat not to do: do not auto-generate the graph from the database, do not force mobile onto GraphQL during the six-month compatibility window, do not expose arbitrary query complexity, and do not rebuild business logic inside resolvers."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The safest plan is an additive one. Keep REST authoritative for current products and use GraphQL as a bounded read API for the analytics dashboard.\n\nFirst, identify the exact dashboard questions: retention, activation funnels, account health, revenue cohorts, or whatever the dashboard needs. Then design a GraphQL schema around those concepts. A common failure mode is treating GraphQL as a prettier database browser; avoid that. Resolvers should call existing domain services or read-optimized projections, not reach around the application.\n\nSequence the eight weeks like this:\n\n- Week 1: schema workshop, compatibility inventory for mobile REST endpoints, and success metrics.\n- Weeks 2-3: GraphQL service skeleton, auth, authorization checks, query complexity limits, tracing, and test fixtures.\n- Weeks 4-5: implement the highest-value dashboard queries and build comparison tests against existing reporting data.\n- Week 6: internal dashboard dogfood with resolver-level observability and load testing.\n- Week 7: beta with a small user group and rollback plan.\n- Week 8: hardening, docs, and a decision record about whether GraphQL expands beyond analytics.\n\nRisk controls matter more than elegance here: preserve REST contracts, version mobile-sensitive behavior, add alerts, and make the GraphQL service easy to disable. Do not attempt a wholesale API rewrite, a client migration, or a schema that promises every backend capability in the first eight weeks."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Use GraphQL as a parallel layer for the new dashboard, not as a replacement for REST.\n\nRecommended plan:\n\n1. Discovery and design: list the dashboard views, the data each view needs, and the REST endpoints or services that already supply that data. Create a schema with dashboard-oriented types such as AccountHealth, UsageCohort, FunnelStep, and RevenueSegment.\n2. Foundation: set up the GraphQL endpoint with the same authentication system, role checks, logging, tracing, and rate limits as the REST API. Add query complexity limits and timeouts from day one.\n3. Build vertically: implement one dashboard page end to end before adding broad schema coverage. This will reveal resolver performance problems early.\n4. Protect mobile: freeze the REST contracts used by mobile, add regression tests, and avoid sharing risky response-shaping code between the new GraphQL path and existing REST endpoints.\n5. Launch gradually: internal use, then selected customers, then wider release after performance and data correctness are proven.\n\nThe team should avoid schema-first perfectionism, database-shaped GraphQL types, dual writes, and any plan that requires old mobile versions to upgrade. The eight-week goal should be a reliable analytics dashboard, not a platform migration."
+    }
+  ]
+}

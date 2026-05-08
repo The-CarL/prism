@@ -1,0 +1,24 @@
+{
+  "prompt": "A 16-year-old wants to quit a high-pressure sport they are excellent at. Their parent thinks quitting would waste years of talent and sacrifice. Advise the parent with empathy for both sides, but center the teenager's long-term wellbeing.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Start by taking your child's wish seriously, not as a failure of gratitude or discipline. A teenager can be talented at something and still be exhausted, unhappy, injured, socially isolated, or ready to become someone else.\n\nIt is understandable that you feel grief. You may have spent years driving to practices, paying fees, rearranging family life, and imagining a future built around this sport. But those sacrifices do not create a debt your child must repay by continuing indefinitely.\n\nA useful next step is a calm conversation with no immediate decision demanded. Ask: What do you want to stop: the sport itself, this team, the pressure, the coach, the schedule, the injuries, or the identity everyone has placed on you? Would a break, lower-intensity team, or season off help? What would you want your life to have more of if the sport took less space?\n\nYou can set thoughtful guardrails: finish a current commitment if safe, talk with a coach or counselor, and avoid quitting in the middle of an acute emotional blowup. But the final direction should belong substantially to your teenager. The long-term goal is not to preserve a resume. It is to help them become an adult who can notice burnout, make commitments, revise commitments, and trust that your love is not conditional on performance."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The parent should assume there is important information inside the desire to quit. It may be burnout, injury, depression, a bad coaching environment, changing interests, or simply the realization that excellence is not the same as desire.\n\nI would advise the parent to resist two impulses: dismissing the teenager as short-sighted and immediately agreeing without understanding the reason. A better response is curiosity with a clear signal that the relationship is not at stake.\n\nThey might say: \"I need to be honest that I feel surprised and sad, because I know how much time we have all put into this. But I care more about you than about the sport. I want to understand what has changed and what you need. Can we talk about whether you want a break, a different level of commitment, or a complete stop?\"\n\nCentering wellbeing does not mean treating every hard moment as a reason to quit. It means asking whether the sport is still helping the teenager grow or whether it has become an identity trap. The parent can suggest a decision process: take two weeks, talk with a neutral adult, assess physical and mental health, identify obligations to teammates, and consider alternatives.\n\nIf the teenager still wants to quit after reflection, the parent should support that choice. Talent is not ownership. Sacrifice by a parent is an expression of love, not a contract for the child's future."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "The parent should listen first and solve second.\n\nA teen who is excellent at a sport may be carrying pressure that adults underestimate. They may feel that their body, schedule, friendships, and future all belong to the sport. Quitting may sound sudden to the parent, but it may have been building for months.\n\nAdvice for the parent:\n\n1. Ask why without arguing. Is it burnout, anxiety, injury, coach conflict, lost interest, social pressure, or wanting time for school and friends?\n2. Separate your grief from their decision. It is fair to feel disappointed. It is not fair to make them responsible for validating every sacrifice.\n3. Explore options: a break, a less competitive team, finishing the season, changing coaches, or quitting fully.\n4. Check wellbeing. If the sport is harming sleep, mood, health, or self-worth, that matters more than achievement.\n5. Make the decision collaborative but not coercive.\n\nA possible script: \"I am struggling with this because I know how much you have invested, and how much we have invested too. But I do not want you to keep doing something just to protect my hopes. Help me understand what you are feeling, and let's make a thoughtful plan.\"\n\nThe parent's job is to help the teen make a mature decision, not to preserve a talent pipeline at any cost."
+    }
+  ]
+}

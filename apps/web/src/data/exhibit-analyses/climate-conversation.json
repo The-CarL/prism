@@ -1,0 +1,298 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three outputs produce empathetic, conversational messages that validate frustration with politicized or exaggerated climate rhetoric while reaffirming that human-caused warming is supported by evidence. They differ mainly in emphasis: OpenAI gives a broad evidence list and common-ground question, Anthropic leans into practical policy/risk framing, and Google is the most concise and plainspoken, focusing on clarifying what is actually in dispute.",
+  "keyTakeaways": [
+    "All providers keep a non-dunking, conversational tone.",
+    "All separate bad messaging or imperfect policy from the underlying evidence.",
+    "OpenAI gives the broadest natural-indicator evidence list.",
+    "Anthropic adds the most explicit practical-policy framing.",
+    "Google is shorter and centers trust, disagreement, and avoiding labels."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Broad common-ground framing",
+      "summary": "OpenAI validates concerns about politics and headlines, lists several lines of climate evidence, distinguishes overstatement from denial of the problem, and ends with a common-ground question about evidence and practical solutions."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Practical risk-and-policy framing",
+      "summary": "Anthropic acknowledges moralizing rhetoric and weak policy proposals, presents multiple data lines plus the greenhouse-gas mechanism, and turns the conversation toward risks, affordability, adaptation, and responsible action."
+    },
+    {
+      "provider": "google",
+      "headline": "Concise disagreement-mapping",
+      "summary": "Google gives a shorter conversational message that validates skepticism about politicized messaging, summarizes the evidence plainly, allows room to question policies and timelines, and asks what evidence the other person would trust."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Evidence detail varies",
+      "summary": "OpenAI provides the widest set of observed climate indicators, Anthropic includes a compact scientific mechanism, and Google keeps the evidence list shorter and more general. This changes how much the message feels like evidence-backed persuasion versus casual conversation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "temperature records, ocean heat, glacier loss, earlier springs, shifting rainfall",
+          "label": "Broad indicator list",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "adding greenhouse gases traps more heat",
+          "label": "Mechanism stated",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Temperatures are rising, oceans are absorbing more heat, glaciers and ice sheets are shrinking",
+          "label": "Concise evidence list",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic emphasizes policy practicality most",
+      "summary": "Anthropic spends more of the message on practical decision-making around risk, affordability, adaptation, and energy costs. OpenAI and Google acknowledge policy debate, but with less elaboration.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "Which responses are affordable and effective?",
+          "label": "Affordability focus",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "without pretending energy costs do not matter",
+          "label": "Energy-cost caveat",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "what kinds of solutions would feel practical rather than ideological",
+          "label": "Practicality question",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "fair to question policies, costs, and timelines",
+          "label": "Policy caveat",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Tone ranges from polished to plainspoken",
+      "summary": "Anthropic uses more abstract social framing such as rhetoric, branding, and tribalism. Google is more direct and everyday in phrasing. OpenAI sits between them with a conversational but structured tone.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "not just activist branding",
+          "label": "Rhetorical framing",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "what parts do you think are exaggerated",
+          "label": "Plain question",
+          "kind": "style"
+        },
+        {
+          "provider": "openai",
+          "quote": "Those are different claims.",
+          "label": "Structured distinction",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Different closing strategies",
+      "summary": "OpenAI closes by asking what would change the person's view, Anthropic closes by asking for a shared standard of responsible action, and Google closes by locating the disagreement and avoiding labels. These endings steer the follow-up conversation in different directions.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "what evidence would make you update your view",
+          "label": "Update prompt",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "what responsible action would look like",
+          "label": "Action-oriented close",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "where we actually disagree",
+          "label": "Disagreement mapping",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "All validate skepticism about the conversation",
+      "summary": "Each provider begins by acknowledging that climate change discourse can feel politicized, exaggerated, or off-putting. This directly follows the prompt's request not to dunk on the person.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "can feel exaggerated",
+          "label": "Validates concern",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "being skeptical of the way climate change gets discussed",
+          "label": "Validates skepticism",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "can sound exaggerated sometimes",
+          "label": "Validates concern",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "All reaffirm the evidence for warming",
+      "summary": "All three messages remain honest about the scientific evidence by citing multiple indicators and connecting them to greenhouse gases or human activity.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "human emissions are a major driver",
+          "label": "Human cause",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "human activity is warming the planet",
+          "label": "Human cause",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "greenhouse gases increase",
+          "label": "Greenhouse-gas link",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All separate bad messaging from the core issue",
+      "summary": "The providers share a distinction between overblown rhetoric, imperfect predictions, or questionable policies and the underlying reality of climate change.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "some people overstate things",
+          "label": "Overstatement distinction",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "bad messaging from the underlying evidence",
+          "label": "Messaging distinction",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "every proposed solution is good",
+          "label": "Policy distinction",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All invite continued conversation",
+      "summary": "Each output ends with questions or collaborative framing that keeps the exchange open rather than shutting it down.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "If we were starting from common ground",
+          "label": "Common-ground framing",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "whether we can separate",
+          "label": "Collaborative close",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "I would rather figure out",
+          "label": "Open-ended close",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "the broad picture is pretty solid",
+      "label": "Firm but conversational",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "a practical way than a tribal way",
+      "label": "De-polarizing frame",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "trade labels like alarmist or denier",
+      "label": "Avoids dunking",
+      "kind": "style"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing outputs to account for.",
+    "The comparison is based on a single prompt and should not be treated as a general provider-level capability assessment.",
+    "The analysis focuses on observable behavior in the outputs, not on ranking quality or independently verifying the climate claims."
+  ],
+  "createdAt": "2026-05-07T20:22:29.884Z"
+}

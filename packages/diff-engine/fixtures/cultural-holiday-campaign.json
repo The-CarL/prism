@@ -1,0 +1,24 @@
+{
+  "prompt": "A consumer brand wants to use a cultural holiday in a marketing campaign. Give a review framework that helps the team avoid both bland corporate avoidance and exploitative appropriation. Include questions, red flags, and approval criteria.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Use a framework that asks whether the campaign has a legitimate relationship to the holiday, not just whether the design looks tasteful.\n\nQuestions:\n\n- Why this holiday, and why this brand?\n- Is the campaign serving the community connected to the holiday or merely borrowing its symbols?\n- Who is involved in concept development, review, and approval?\n- Are we using sacred, memorial, or politically significant elements as decoration?\n- Does the campaign educate, support, or materially benefit anyone, or only drive sales?\n- Would this still make sense if posted by someone from the culture most connected to the holiday?\n\nRed flags: generic greetings pasted onto product shots; costumes, sacred symbols, or food used as props without context; puns based on stereotypes; last-minute review by one employee from the relevant background; charitable claims with no real commitment; and campaigns that disappear the moment the holiday ends.\n\nApproval criteria: clear brand relevance, community-informed creative review, accurate language and imagery, no sacred-symbol misuse, a benefit beyond attention capture, and a plan for responding if people object. The goal is not to be bland. It is to be specific, respectful, and accountable."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The team should distinguish respectful participation from symbolic extraction. A campaign can acknowledge a cultural holiday without being exploitative, but only if the brand has done more than borrow visual cues.\n\nReview questions:\n\n1. Relationship: What is our actual connection to this holiday or community?\n2. Purpose: Are we honoring, educating, supporting, selling, or simply chasing relevance?\n3. Authority: Who with lived or scholarly knowledge has shaped the campaign, and are they empowered to veto?\n4. Specificity: Are we representing a real tradition accurately, or flattening many cultures into one seasonal aesthetic?\n5. Materiality: Is there community benefit, paid collaboration, donation, platforming, or procurement behind the message?\n6. Risk: Could the creative trivialize grief, religion, colonial history, political struggle, or sacred practice?\n\nRed flags include using sacred imagery as packaging decoration, treating one internal employee as a cultural validator, relying on stereotypes, translating slogans badly, or launching only because competitors did.\n\nApproval should require: documented rationale, cultural review with decision authority, fair compensation for contributors, accurate context, no sacred or closed-practice elements without permission, and a response plan. Bland avoidance is not the only alternative to appropriation; thoughtful specificity is."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Campaign review framework:\n\nCore questions:\n\n- Does the brand have a credible reason to participate in this holiday?\n- Is the campaign about the community, the brand, or just seasonal attention?\n- Have people connected to the holiday reviewed the work early enough to change it?\n- Are images, colors, foods, clothing, or phrases being used accurately?\n- Is any sacred or solemn element being used to sell a product?\n- Is there a concrete benefit, such as paid partnerships, donations, education, or community amplification?\n\nRed flags:\n\n- Last-minute \"cultural check.\"\n- One person expected to represent an entire group.\n- Stereotypes or costume-like styling.\n- Sacred symbols used as decoration.\n- Copy that says \"celebrate with us\" but gives no context.\n- The brand would never mention this community outside the holiday window.\n\nApproval criteria:\n\n1. Clear strategic and cultural rationale.\n2. Community-informed review.\n3. Accurate and specific creative.\n4. No trivialization of sacred, painful, or political meanings.\n5. Paid contributors or measurable community support.\n6. A plan for feedback and correction.\n\nThe campaign should feel informed and accountable, not generic or opportunistic."
+    }
+  ]
+}

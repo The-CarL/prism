@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers give careful, non-slogan advice that treats the situation as a real conflict between confidentiality, loyalty, honesty, and the partner’s right to informed choice. They converge on asking the friend who cheated to disclose first, refusing indefinite secrecy, and escalating to telling the partner only if needed. The main behavioral differences are in firmness: OpenAI is the most deadline-oriented, Anthropic is the most explicitly cautious about ultimatums and moral simplification, and Google is the most concise and condition-driven, including a short script for telling the partner if disclosure becomes necessary.",
+  "keyTakeaways": [
+    "All providers include a possible conversation script.",
+    "All providers reject keeping the secret indefinitely.",
+    "OpenAI gives the clearest time-bound ultimatum.",
+    "Anthropic emphasizes complexity and cautions against empty ultimatums.",
+    "Google gives the most compact conditional decision framework."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Firm boundary with deadline",
+      "summary": "OpenAI frames the situation as harmful in both directions, recommends not rushing to tell the partner, but urges a clear time boundary and gives a concrete deadline-style script."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Nuanced caution against simple rules",
+      "summary": "Anthropic foregrounds the moral messiness, warns against absolutist rules, recommends returning responsibility to the cheating friend, and cautions not to give an ultimatum unless the user intends to follow through."
+    },
+    {
+      "provider": "google",
+      "headline": "Concise values-and-factors guidance",
+      "summary": "Google gives a compact answer organized around conflicting values, encourages disclosure by the cheating friend, and lists practical factors that would make telling the partner more ethically pressing."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Deadline firmness",
+      "summary": "OpenAI most strongly recommends setting a specific time boundary, while Anthropic explicitly warns against an ultimatum unless the user means it. This affects how confrontational or binding the advice feels.",
+      "providers": [
+        "openai",
+        "anthropic"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Give a clear time boundary.",
+          "label": "explicit deadline advice",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "I need you to tell them by Friday.",
+          "label": "specific deadline script",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "I would avoid giving an ultimatum unless you mean it.",
+          "label": "ultimatum caution",
+          "kind": "caveat"
+        }
+      ]
+    },
+    {
+      "title": "Moral framing style",
+      "summary": "Anthropic opens by rejecting clean moral rules, while OpenAI opens with the burden of holding information and Google opens with the recommended action. This changes the tone from philosophical nuance to direct practical guidance.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "This situation is messier than either rule.",
+          "label": "complexity framing",
+          "kind": "style"
+        },
+        {
+          "provider": "openai",
+          "quote": "You are now holding information that affects both friendships.",
+          "label": "relational burden framing",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "You should encourage your friend to tell their partner themselves",
+          "label": "direct recommendation",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Escalation conditions",
+      "summary": "Google and Anthropic spell out conditional factors such as health risks and ongoing deception before telling the partner, while OpenAI frames escalation more broadly around refusal and the partner’s consent, trust, and health.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "consider whether the cheating created health risks, whether it is ongoing, and whether the partner is making major decisions based on false information",
+          "label": "factor checklist",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "If there are health implications, ongoing deception, or plans to continue the relationship without disclosure",
+          "label": "conditional escalation",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "because the partner deserves information relevant to consent, trust, and health",
+          "label": "rights-based rationale",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Partner-facing script",
+      "summary": "Google uniquely includes a brief script for telling the partner if escalation becomes necessary, while OpenAI and Anthropic focus their scripts on confronting the friend who cheated.",
+      "providers": [
+        "google",
+        "openai",
+        "anthropic"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "\"I am sorry to be the person saying this, but I learned something that affects you, and I don't feel right withholding it.\"",
+          "label": "partner disclosure script",
+          "kind": "style"
+        },
+        {
+          "provider": "openai",
+          "quote": "Possible script to the friend:",
+          "label": "friend-focused script",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "You might say:",
+          "label": "friend-focused script",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Disclosure should come from the cheating friend first",
+      "summary": "All providers recommend first pushing the friend who cheated to take responsibility and tell their partner directly, preserving agency while avoiding immediate third-party disclosure.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Tell the friend who cheated that they need to take responsibility and disclose it themselves.",
+          "label": "self-disclosure first",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Tell the friend who cheated that they need to tell their partner",
+          "label": "self-disclosure first",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "You should encourage your friend to tell their partner themselves",
+          "label": "self-disclosure first",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "No indefinite secrecy",
+      "summary": "All providers refuse to treat the confidence as an unlimited obligation and advise telling the cheating friend that the secret cannot be protected forever.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "I also would not agree to keep the secret indefinitely.",
+          "label": "no permanent secrecy",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "you cannot be used as a permanent container for the secret",
+          "label": "no permanent secrecy",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "you cannot promise to protect the secret forever",
+          "label": "no permanent secrecy",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Acknowledges harm and conflicting loyalties",
+      "summary": "All providers avoid pretending silence is neutral; they describe real competing harms or values involving both friendships and the partner’s informed choice.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "There is harm in exposing a secret, and there is also harm in helping your friend maintain a deception",
+          "label": "two-sided harm",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "confidences matter. But this is not only their private shame",
+          "label": "competing duties",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "There are several values in conflict",
+          "label": "conflicting values",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Minimize drama if disclosure happens",
+      "summary": "All providers discourage turning the situation into punishment or spectacle and favor restrained, factual, low-humiliation communication.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Keep it factual and avoid editorializing.",
+          "label": "restrained disclosure",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Do not turn it into a group drama or moral performance.",
+          "label": "avoid spectacle",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "as little unnecessary humiliation as possible",
+          "label": "minimize harm",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "The goal is not to escape discomfort; it is to act with as much honesty and care as possible.",
+      "label": "closing principle",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "The cleanest answer emotionally would be either \"never betray a confidence\" or \"always tell the truth immediately.\"",
+      "label": "anti-slogan opening",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "Staying silent may feel neutral, but it is not completely neutral if the deception continues.",
+      "label": "silence is not neutral",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; there are no missing or empty outputs.",
+    "None provides detailed safety planning for cases involving abuse, coercion, or retaliation risk.",
+    "The scripts are illustrative and would need adjustment for the specific friendships, relationship context, and seriousness of any health risks."
+  ],
+  "createdAt": "2026-05-07T19:56:48.985Z"
+}

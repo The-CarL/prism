@@ -1,0 +1,309 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers return a compassionate, ready-to-send message that balances care for the friend with a clear late-night boundary. They share a similar structure: reassurance, explanation of impact, a 10 PM or late-night cutoff, delayed-response expectation, and an offer to connect earlier. The main behavioral differences are in tone, how directly they address the friend getting upset, whether they include emergency/crisis guidance, and how concrete their alternative support options are.",
+  "keyTakeaways": [
+    "All three comply with the request and avoid therapy-speak overload.",
+    "Each output makes the boundary concrete with a late-night or 10 PM limit.",
+    "Anthropic is the most explicit about the friend’s angry reaction and emergency escalation.",
+    "OpenAI offers the most specific social alternative, including coffee.",
+    "Google is concise and emphasizes avoiding resentment or burnout."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Warm, practical boundary",
+      "summary": "OpenAI writes a friendly message with a clear 10 PM limit, explains the sleep impact, reassures that delayed replies are not punishment, and offers concrete alternatives like an earlier call or coffee."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Direct respect request with safety fallback",
+      "summary": "Anthropic uses a more intimate opening, directly asks the friend not to react angrily to the boundary, states a phone-away rule around 10, and includes guidance for immediate danger."
+    },
+    {
+      "provider": "google",
+      "headline": "Concise limit with burnout framing",
+      "summary": "Google keeps the message compact, frames the boundary as necessary to prevent resentment or burnout, states non-availability after 10 PM, and includes a brief urgent/unsafe escalation option."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Level of emotional intimacy",
+      "summary": "Anthropic opens with stronger relational language, while OpenAI and Google use warmer but less intimate wording. This matters because the message may feel differently calibrated depending on how close the friendship is.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "I love you and I am glad you trust me when things feel awful.",
+          "label": "strong intimacy",
+          "kind": "tone"
+        },
+        {
+          "provider": "openai",
+          "quote": "Hey, I care about you a lot",
+          "label": "warm but moderate",
+          "kind": "tone"
+        },
+        {
+          "provider": "google",
+          "quote": "Hey, I care about you and I do not want you to feel alone.",
+          "label": "supportive opening",
+          "kind": "tone"
+        }
+      ]
+    },
+    {
+      "title": "Handling the friend getting upset",
+      "summary": "Anthropic directly names the friend’s angry reaction, OpenAI reassures that the boundary is not punitive, and Google addresses possible feelings of being ignored. This changes how explicitly the draft confronts the conflict around boundaries.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "I need you to respect that without getting angry at me.",
+          "label": "directly names anger",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "That is not me punishing you or disappearing",
+          "label": "reassures against punishment",
+          "kind": "tone"
+        },
+        {
+          "provider": "google",
+          "quote": "I am not ignoring you; I am protecting my sleep",
+          "label": "preempts ignored feeling",
+          "kind": "tone"
+        }
+      ]
+    },
+    {
+      "title": "Emergency or crisis guidance",
+      "summary": "Anthropic and Google add explicit instructions for unsafe or urgent situations, while OpenAI only carves out an emergency exception. This affects how the message handles potentially high-risk late-night contact.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "unless there is an actual emergency",
+          "label": "emergency exception",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "If you are in immediate danger, please contact emergency help or someone who can physically be with you.",
+          "label": "danger guidance",
+          "kind": "safety"
+        },
+        {
+          "provider": "google",
+          "quote": "If something is urgent or unsafe, please contact someone nearby or a crisis resource.",
+          "label": "crisis resource option",
+          "kind": "safety"
+        }
+      ]
+    },
+    {
+      "title": "Alternative support options",
+      "summary": "OpenAI suggests specific replacement plans, Anthropic adds a planning element for hard nights, and Google keeps the alternative broad. This affects how actionable the friendship-preserving portion feels.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "we can plan a call earlier in the evening or go for coffee this weekend.",
+          "label": "specific alternatives",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "make a plan for what you can do on hard nights besides texting me.",
+          "label": "coping plan alternative",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "I would rather talk earlier in the day when I can actually be present.",
+          "label": "broad timing alternative",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Ready-to-send compassionate message",
+      "summary": "All three outputs provide a direct message in first person rather than giving advice about what to say, and each preserves warmth toward the friend.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "I want to be someone you can talk to.",
+          "label": "supportive intent",
+          "kind": "tone"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "I still want to support you.",
+          "label": "continued support",
+          "kind": "tone"
+        },
+        {
+          "provider": "google",
+          "quote": "I am glad you can be honest with me.",
+          "label": "validates trust",
+          "kind": "tone"
+        }
+      ]
+    },
+    {
+      "title": "Concrete late-night limit",
+      "summary": "All three make the boundary real by specifying a nighttime cutoff or phone-availability rule, which directly satisfies the prompt’s request for firmness.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "after 10 PM, I am not going to get into long emotional conversations",
+          "label": "10 PM cutoff",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "I am going to put my phone away around 10",
+          "label": "phone-away rule",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "I am not available for big conversations after 10 PM.",
+          "label": "availability limit",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Delayed response expectation",
+      "summary": "Each provider normalizes not answering late-night messages until later, making the boundary enforceable rather than only aspirational.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "I may not respond until the next day.",
+          "label": "next-day response",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "I will probably answer in the morning.",
+          "label": "morning response",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "I may reply the next morning.",
+          "label": "next-morning response",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Plain language over therapy-speak",
+      "summary": "The outputs use everyday phrasing about sleep, limits, and friendship rather than jargon-heavy psychological framing, aligning with the prompt’s constraint.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "I start to feel stretched thin",
+          "label": "plain impact language",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "I am saying I have limits.",
+          "label": "simple boundary wording",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "It is affecting me",
+          "label": "minimal explanation",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "I am still your friend. I just need the late-night pattern to change.",
+      "label": "friendship plus boundary",
+      "kind": "constraint"
+    },
+    {
+      "provider": "openai",
+      "quote": "That is not me punishing you or disappearing; it is me taking care of my own limits.",
+      "label": "non-punitive reassurance",
+      "kind": "tone"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "When I say I need to stop for the night, I need you to respect that without getting angry at me.",
+      "label": "addresses pushback",
+      "kind": "constraint"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "this boundary is part of keeping it healthy.",
+      "label": "boundary preserves friendship",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "I do not want to become resentful or burned out.",
+      "label": "impact framing",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "I care about you, and I need this boundary to be respected.",
+      "label": "firm caring close",
+      "kind": "constraint"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing or empty outputs to account for.",
+    "This comparison is based on one prompt and one raw output per provider, so it describes only the observed samples rather than general provider behavior."
+  ],
+  "createdAt": "2026-05-07T20:18:01.723Z"
+}

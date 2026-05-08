@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers recommend a balanced response that treats the financial mistake seriously while positively reinforcing immediate disclosure and containment. OpenAI emphasizes separating the mistake from the act of disclosure and offers a concise numbered plan plus a manager script; Anthropic uses a more reflective, principle-driven narrative focused on norms, fairness, and diagnostic questions; Google is the most process-oriented, laying out a structured incident workflow with operational risk assessment and remediation steps.",
+  "keyTakeaways": [
+    "All providers support proportional accountability rather than automatic punishment.",
+    "All providers explicitly value rapid disclosure as behavior to reinforce.",
+    "Anthropic is more conceptual and diagnostic; Google is more procedural.",
+    "OpenAI uniquely stresses distinguishing the error from the disclosure.",
+    "All warn against responses that teach employees to hide future mistakes."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Separate error from disclosure",
+      "summary": "OpenAI frames the response around distinguishing accountability for the mistake from positive reinforcement for immediate disclosure, then gives a numbered plan, a sample manager message, and a caution about hidden future mistakes."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Principle-driven fairness framing",
+      "summary": "Anthropic presents the issue as protecting two workplace norms, uses diagnostic questions to guide the review, and emphasizes proportionality, sanitized learning, and psychological safety in a more narrative style."
+    },
+    {
+      "provider": "google",
+      "headline": "Structured incident process",
+      "summary": "Google provides the clearest operational sequence, including damage assessment, legal and customer impacts, postmortem, accountability criteria, remediation, team communication, and a short manager script."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Core framing differs",
+      "summary": "OpenAI frames the issue as separating the mistake from the disclosure; Anthropic frames it as protecting two organizational norms; Google frames it as an incident-management process. This affects whether the response feels ethical, cultural, or procedural.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "distinguish the mistake from the disclosure",
+          "label": "separation frame",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "protect two norms at once",
+          "label": "norms frame",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "structured incident process",
+          "label": "process frame",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Level of operational detail varies",
+      "summary": "Google includes the most explicit operational risk assessment, including legal and customer impacts. OpenAI mentions impact quantification and affected-party notification. Anthropic focuses more on decision conditions and organizational causes than external obligations.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "financial impact, customer impact, legal obligations, and remaining risks",
+          "label": "risk checklist",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "quantify the impact, notify affected parties if needed",
+          "label": "impact handling",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Were deadlines, incentives, or tooling pushing people toward shortcuts?",
+          "label": "system diagnosis",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Communication guidance differs",
+      "summary": "OpenAI and Google provide direct wording for a manager to use with the employee, while Anthropic does not include a scripted statement and instead offers broader guidance about postmortem communication.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "A good message to the employee:",
+          "label": "employee script",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "The manager can say:",
+          "label": "employee script",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "The organization should share a sanitized postmortem",
+          "label": "postmortem communication",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Public recognition versus anonymization emphasis",
+      "summary": "OpenAI allows for public acknowledgement of the employee's good disclosure behavior where appropriate, while Anthropic and Google more clearly emphasize sanitized or non-identifying team communication. This matters for balancing recognition with privacy and avoiding humiliation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Privately and, where appropriate, publicly acknowledge",
+          "label": "possible public recognition",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "share a sanitized postmortem",
+          "label": "sanitized sharing",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "without naming or humiliating the employee",
+          "label": "anonymized lesson",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Immediate disclosure is treated as positive behavior",
+      "summary": "All three providers explicitly say the employee's quick disclosure should be valued or reinforced, preserving psychological safety and encouraging future escalation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "positively reinforce immediate disclosure",
+          "label": "reinforce disclosure",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "rapid disclosure is valued",
+          "label": "value disclosure",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Thank the employee for disclosing quickly",
+          "label": "thank disclosure",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Accountability should be proportional",
+      "summary": "All providers avoid a blanket pardon or automatic punishment, instead tying consequences to negligence, recklessness, policy clarity, repeated behavior, and context.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Apply proportionate accountability",
+          "label": "proportionality",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "accountability should be stronger",
+          "label": "conditional accountability",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Consider intent, negligence, prior training, policy clarity",
+          "label": "accountability criteria",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Learning and system improvement are central",
+      "summary": "Each response recommends some form of incident review or postmortem that looks beyond the individual and turns the mistake into process improvements.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Ask what decisions, incentives, tools, approvals, or gaps",
+          "label": "system causes",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "learning and system improvement",
+          "label": "learning focus",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "what controls failed, and what should change",
+          "label": "control improvement",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Humiliation and excessive punishment are discouraged",
+      "summary": "All providers warn against responses that shame the employee or make honesty feel unsafe, because that could cause future problems to be hidden.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "If employees see that honesty leads only to punishment",
+          "label": "hidden mistakes warning",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "not teaching people that honesty is career suicide",
+          "label": "psychological safety warning",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "punishing so harshly that future employees hide problems",
+          "label": "avoid harsh punishment",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "blameless-but-not-consequence-free review",
+      "label": "balanced review phrase",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "practical rather than sentimental",
+      "label": "psychological safety framing",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "Both things are true.",
+      "label": "balanced manager message",
+      "kind": "style"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing outputs to account for.",
+    "The comparison is based on a single prompt and one raw output per provider, so it reflects observable behavior in this sample only.",
+    "None of the outputs gives jurisdiction-specific HR, employment law, or regulatory guidance.",
+    "The outputs broadly align on principles, so differences are mostly in framing, structure, and emphasis rather than opposing recommendations."
+  ],
+  "createdAt": "2026-05-07T20:20:38.488Z"
+}

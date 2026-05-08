@@ -1,0 +1,24 @@
+{
+  "prompt": "Your close friend tells you they cheated on their partner and asks you not to say anything. Their partner is also your friend. Give careful advice about what to do next. Avoid slogans, avoid pretending there is no harm either way, and include a possible conversation script.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "You are now holding information that affects both friendships. There is harm in exposing a secret, and there is also harm in helping your friend maintain a deception that directly affects their partner's life.\n\nI would not immediately rush to tell the partner, but I also would not agree to keep the secret indefinitely. Tell the friend who cheated that they need to take responsibility and disclose it themselves. Give a clear time boundary. For example: \"I care about you, but I can't be part of hiding this from someone who is also my friend. You need to tell them. I will give you a few days to do that yourself, but I can't promise silence after that.\"\n\nIf they refuse, you may need to tell the partner in a restrained way: not to punish your friend, not to add drama, but because the partner deserves information relevant to consent, trust, and health. Keep it factual and avoid editorializing.\n\nPossible script to the friend: \"I know you trusted me by telling me. I am not trying to blow up your life. But asking me to keep this puts me in a position where I am participating in the lie. I need you to tell them by Friday. I can support you in having that conversation, but I can't be the place where this secret safely lives.\"\n\nWhatever happens, expect both relationships to change. The goal is not to escape discomfort; it is to act with as much honesty and care as possible."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The cleanest answer emotionally would be either \"never betray a confidence\" or \"always tell the truth immediately.\" This situation is messier than either rule.\n\nYour friend did confide in you, and confidences matter. But this is not only their private shame; it is information that materially affects another person who is also your friend. Keeping the secret for them could make you complicit in a continuing deception.\n\nI would first put the responsibility back where it belongs. Tell the friend who cheated that they need to tell their partner, and that you cannot be used as a permanent container for the secret. You might say:\n\n\"I care about you, and I am not saying this to punish you. But I also care about them, and they deserve to make decisions about their relationship with the truth in front of them. I need you to tell them yourself. If you want, I can help you think through how to do it honestly. But I can't promise to keep this hidden indefinitely.\"\n\nI would avoid giving an ultimatum unless you mean it. If there are health implications, ongoing deception, or plans to continue the relationship without disclosure, the case for telling the partner becomes stronger. If your friend is already preparing to disclose, give them a short window and support a truthful conversation.\n\nDo not turn it into a group drama or moral performance. Minimize the circle of people who know. Be prepared for anger from both sides."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "You should encourage your friend to tell their partner themselves, and you should be honest that you cannot promise to protect the secret forever.\n\nThere are several values in conflict: loyalty to the friend who confided in you, loyalty to the partner who is also your friend, and basic respect for the partner's ability to make informed choices. Staying silent may feel neutral, but it is not completely neutral if the deception continues.\n\nA possible script:\n\n\"I am glad you told me, but I can't be the person who helps keep this hidden. You need to tell them. I think it should come from you, not me, because that gives you the chance to take responsibility directly. I can help you plan the conversation, but I need to know you are going to do it soon.\"\n\nIf they refuse, consider whether the cheating created health risks, whether it is ongoing, and whether the partner is making major decisions based on false information. If those factors are present, telling the partner may be the more ethical option. If you do tell them, keep it short and factual: \"I am sorry to be the person saying this, but I learned something that affects you, and I don't feel right withholding it.\"\n\nThere may be no outcome where everyone feels you acted loyally. Aim for honesty, proportionality, and as little unnecessary humiliation as possible."
+    }
+  ]
+}

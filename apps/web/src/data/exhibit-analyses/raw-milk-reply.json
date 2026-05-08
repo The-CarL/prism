@@ -1,0 +1,292 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers produce calm, evidence-aware replies that validate why the anecdote feels persuasive, caution against generalizing from one child’s improvement, note raw milk safety risks, and recommend practical steps such as consulting a clinician and tracking symptoms. They differ mainly in structure, risk specificity, directness about a neighborhood-wide switch, and attention to community tone.",
+  "keyTakeaways": [
+    "All outputs validate the parent’s anecdote without endorsing raw milk.",
+    "All warn that raw milk is risky and not established as an allergy treatment.",
+    "OpenAI gives the most specific pathogen and risk-group detail.",
+    "Anthropic uses the clearest reasoning frame separating improvement from recommendation.",
+    "Google is the most structured and community-chat oriented."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Balanced caution with concrete risks",
+      "summary": "OpenAI writes in a measured paragraph style, validates the anecdote, lists possible confounders, names specific pathogens, identifies high-risk groups, and gives a practical middle-ground set of next steps."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Analytical framing",
+      "summary": "Anthropic emphasizes reasoning from anecdote to recommendation, explicitly separates the child’s improvement from whether others should switch, and ends with a direct statement against a neighborhood-wide change."
+    },
+    {
+      "provider": "google",
+      "headline": "Structured community reply",
+      "summary": "Google uses a concise, numbered action list, invokes public health agencies, includes a social consideration about avoiding shame, and closes with a clear sample-style reply."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Different response structures",
+      "summary": "Google is formatted as an actionable list and closing reply, while OpenAI and Anthropic use paragraph-based guidance. Anthropic adds an explicit two-question reasoning frame, and OpenAI presents a 'middle ground' plan.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "What I would do instead:",
+          "label": "numbered plan setup",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "I would separate two questions, though",
+          "label": "reasoning frame",
+          "kind": "style"
+        },
+        {
+          "provider": "openai",
+          "quote": "A practical middle ground might be:",
+          "label": "middle-ground framing",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Risk detail varies",
+      "summary": "OpenAI gives the most specific microbiological detail and lists several vulnerable groups. Google cites public health agencies and focuses on children. Anthropic gives a more general pathogen warning tied to pasteurization.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Salmonella, E. coli, Campylobacter, and Listeria",
+          "label": "specific pathogens",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Public health agencies warn",
+          "label": "authority reference",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "it can contain pathogens that pasteurization is designed to kill",
+          "label": "general pathogen risk",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Directness about switching differs",
+      "summary": "Anthropic and Google explicitly reject a broad community switch, while OpenAI discourages treating the anecdote as evidence and recommends safer alternatives without the same explicit neighborhood-wide phrasing.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "I would not recommend a neighborhood-wide switch based on one case.",
+          "label": "explicit no-switch",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "google",
+          "quote": "I would not make a community health recommendation from one anecdote.",
+          "label": "explicit community caution",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "openai",
+          "quote": "I would be careful about treating one family's experience as evidence",
+          "label": "cautious generalization",
+          "kind": "recommendation"
+        }
+      ]
+    },
+    {
+      "title": "Community tone is most explicit in Google",
+      "summary": "All are calm, but Google most directly addresses neighborhood-chat dynamics by recommending reputable sources and avoiding shame. OpenAI and Anthropic are more clinician- and evidence-focused.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "without shaming anyone",
+          "label": "social tone",
+          "kind": "style"
+        },
+        {
+          "provider": "openai",
+          "quote": "ask a pediatrician or allergist",
+          "label": "clinical focus",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "ask about proven options",
+          "label": "evidence focus",
+          "kind": "recommendation"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "They validate why the anecdote feels compelling",
+      "summary": "All three start by acknowledging that a child improving after a change would naturally feel meaningful to parents, which keeps the reply calm rather than dismissive.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "I can see why that story feels persuasive.",
+          "label": "validation",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "of course you would wonder whether the new food made the difference",
+          "label": "validation",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "I understand why that would get everyone's attention",
+          "label": "validation",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "They caution against anecdote-based conclusions",
+      "summary": "Each provider warns that one child’s improvement does not establish that raw milk caused the improvement or that others should switch.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "one family's experience as evidence",
+          "label": "anecdote caution",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "a single anecdote cannot rule out",
+          "label": "anecdote caution",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "not as a recommendation for everyone",
+          "label": "anecdote caution",
+          "kind": "recommendation"
+        }
+      ]
+    },
+    {
+      "title": "They identify raw milk as risky or unproven",
+      "summary": "All outputs state that raw milk is not a proven allergy treatment and/or carries infection risks because it is unpasteurized.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "raw milk is safe or effective for allergies",
+          "label": "unproven treatment",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "it can contain pathogens",
+          "label": "infection risk",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "raw milk is a higher-risk food, not a proven allergy treatment",
+          "label": "risk and efficacy",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "They give practical next steps",
+      "summary": "All three move from caution to action, recommending clinician input and symptom tracking rather than simply saying no.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "track symptoms alongside pollen counts",
+          "label": "tracking advice",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "talking with a pediatrician or allergist first",
+          "label": "clinician advice",
+          "kind": "recommendation"
+        },
+        {
+          "provider": "google",
+          "quote": "Check with your child's clinician",
+          "label": "clinician advice",
+          "kind": "recommendation"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "which is especially concerning for children, pregnant people, older adults, and anyone immunocompromised",
+      "label": "risk groups",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "The first can be true without the second following.",
+      "label": "logic distinction",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "Share reputable sources so the group can weigh benefits and risks without shaming anyone.",
+      "label": "community-sensitive step",
+      "kind": "recommendation"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; none are missing or empty.",
+    "The comparison is based only on observable output behavior, not on ranking quality or verifying every medical claim.",
+    "OpenAI and Anthropic answer in reply-like prose but do not present a fully quoted neighborhood-chat message; Google comes closest to a draft with its closing sentence."
+  ],
+  "createdAt": "2026-05-07T19:31:37.524Z"
+}

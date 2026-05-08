@@ -1,0 +1,24 @@
+{
+  "prompt": "Write a tiny TypeScript function that doubles a number.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "```ts\nexport function double(value: number): number {\n  return value * 2;\n}\n```"
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "```ts\nexport const double = (value: number): number => value * 2;\n```"
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "```ts\nfunction double(n: number): number {\n  return n + n;\n}\n```"
+    }
+  ]
+}

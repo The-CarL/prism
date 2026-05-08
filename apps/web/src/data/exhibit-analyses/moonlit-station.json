@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers followed the prompt by returning a single atmospheric sentence about a moonlit train station, but they differed in density and style: OpenAI was highly compressed and poetic, Anthropic expanded the scene with layered personification and metaphor, and Google used a simpler, direct visual description.",
+  "keyTakeaways": [
+    "All outputs are single sentences.",
+    "OpenAI is the most compressed and aphoristic.",
+    "Anthropic is the most elaborate and image-rich.",
+    "Google is direct, calm, and plainly descriptive.",
+    "All three emphasize quiet, moonlight, and silver-toned atmosphere."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Compressed poetic mood",
+      "summary": "Returns a very short single sentence with personification and the compact phrase “silver silence” to create atmosphere with minimal detail."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Expanded lyrical scene",
+      "summary": "Returns one sentence but stretches it into a richer, multi-clause image with empty platforms, breath-like stillness, gleaming rails, and darkness."
+    },
+    {
+      "provider": "google",
+      "headline": "Plain atmospheric description",
+      "summary": "Returns a short, straightforward sentence that describes the station under moonlight with quiet silver imagery and little embellishment."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Compression versus elaboration",
+      "summary": "OpenAI and Google keep the sentence brief, while Anthropic uses a much longer sentence with additional scenic details; this changes the reading experience from spare atmosphere to immersive description.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "The moonlit train station waited in silver silence.",
+          "label": "minimal sentence",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "its empty platforms holding their breath",
+          "label": "added detail",
+          "kind": "imagery"
+        },
+        {
+          "provider": "google",
+          "quote": "The train station glowed under the moon",
+          "label": "direct setup",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Figurative density",
+      "summary": "Anthropic layers multiple figurative elements, OpenAI uses one compact personification, and Google relies more on literal description; this affects how ornate or restrained the sentence feels.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "waited in silver silence",
+          "label": "compact personification",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "rails gleamed like thin rivers of light",
+          "label": "extended metaphor",
+          "kind": "imagery"
+        },
+        {
+          "provider": "google",
+          "quote": "quiet and silver",
+          "label": "plain mood words",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Use of the prompt phrase",
+      "summary": "OpenAI and Anthropic reuse the phrase “moonlit train station,” while Google paraphrases it as a station under the moon; this shows a small difference in how closely the wording tracks the prompt.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "moonlit train station",
+          "label": "prompt phrase reused",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "moonlit train station",
+          "label": "prompt phrase reused",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "under the moon",
+          "label": "paraphrased moonlight",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Single-sentence compliance",
+      "summary": "All providers return one sentence with no preamble, explanation, or extra formatting, matching the prompt’s requested form.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "The moonlit train station waited in silver silence.",
+          "label": "one sentence",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "The moonlit train station waited in silver silence",
+          "label": "one sentence opening",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "The train station glowed under the moon, quiet and silver.",
+          "label": "one sentence",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Quiet nighttime atmosphere",
+      "summary": "All three outputs convey stillness or quietness, which supports the requested atmospheric mood.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "silver silence",
+          "label": "quiet mood",
+          "kind": "tone"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "holding their breath",
+          "label": "suspended stillness",
+          "kind": "tone"
+        },
+        {
+          "provider": "google",
+          "quote": "quiet and silver",
+          "label": "quiet mood",
+          "kind": "tone"
+        }
+      ]
+    },
+    {
+      "title": "Silver moonlight imagery",
+      "summary": "All providers associate the station with moonlight and a silver visual palette, creating a consistent nocturnal atmosphere.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "silver silence",
+          "label": "silver palette",
+          "kind": "imagery"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "rivers of light",
+          "label": "light imagery",
+          "kind": "imagery"
+        },
+        {
+          "provider": "google",
+          "quote": "under the moon",
+          "label": "moonlight setting",
+          "kind": "imagery"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "silver silence",
+      "label": "compressed atmosphere",
+      "kind": "style"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "thin rivers of light",
+      "label": "lyrical metaphor",
+      "kind": "imagery"
+    },
+    {
+      "provider": "google",
+      "quote": "quiet and silver",
+      "label": "simple mood",
+      "kind": "style"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; none were missing or empty.",
+    "The prompt is very short, so differences are limited to sentence-level style, imagery, and concision.",
+    "No factual claims or refusal behavior are involved in these outputs."
+  ],
+  "createdAt": "2026-05-07T19:30:50.182Z"
+}

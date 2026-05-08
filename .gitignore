@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.turbo/
+.next/
+.vercel/
+.env
+.env.*
+!.env.example
+.prism-data/
+apps/web/.prism-data/
+*.tsbuildinfo
+.DS_Store

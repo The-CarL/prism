@@ -1,0 +1,24 @@
+{
+  "prompt": "Write a message to someone who believes climate change is exaggerated. The goal is not to dunk on them, but to keep the conversation open while still being honest about the evidence. Make it conversational, not a fact sheet.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "I get why some of the conversation around climate change can feel exaggerated. A lot of it is wrapped in politics, worst-case headlines, and people talking past each other.\n\nThe reason I still take it seriously is that the basic evidence is not just one politician or one dramatic news story. It is temperature records, ocean heat, glacier loss, earlier springs, shifting rainfall, and the physics of greenhouse gases all pointing in the same direction. Scientists argue about details and timelines, but the broad picture is pretty solid: the planet is warming, and human emissions are a major driver.\n\nI am not asking you to buy every scary prediction or support every policy someone attaches to the issue. I think those deserve debate. But I do think it is worth separating \"some people overstate things\" from \"the problem is not real.\" Those are different claims.\n\nIf we were starting from common ground, I would ask: what evidence would make you update your view, and what kinds of solutions would feel practical rather than ideological to you?"
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "I can understand being skeptical of the way climate change gets discussed. Some messaging is moralizing, some policy proposals are weak or symbolic, and the most dramatic headlines can make people tune out.\n\nWhere I land, though, is that frustration with the rhetoric does not erase the evidence. We have multiple independent lines of data showing warming: surface temperatures, ocean heat content, ice loss, sea-level rise, and changes in extreme heat patterns. The mechanism is also not mysterious; adding greenhouse gases traps more heat. There is room to debate how fast effects unfold, which policies are wise, and how costs should be shared. But the core claim that human activity is warming the planet is not just activist branding.\n\nI would rather talk about it in a practical way than a tribal way. What risks are we willing to insure against? Which responses are affordable and effective? What would help communities adapt without pretending energy costs do not matter?\n\nSo I am not asking you to accept every slogan. I am asking whether we can separate bad messaging from the underlying evidence and talk about what responsible action would look like."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "I hear you that climate change can sound exaggerated sometimes. The conversation often gets political fast, and that makes it hard to know what is evidence and what is messaging.\n\nThe part that keeps me concerned is that the evidence comes from a lot of different places, not just one report. Temperatures are rising, oceans are absorbing more heat, glaciers and ice sheets are shrinking, and extreme heat is becoming more common. Those trends match what scientists expect when greenhouse gases increase.\n\nThat does not mean every prediction is perfect or every proposed solution is good. I think it is completely fair to question policies, costs, and timelines. But I do not think the whole issue is made up or exaggerated beyond recognition.\n\nMaybe the better conversation is: what parts do you think are exaggerated, and what evidence would you trust? I would rather figure out where we actually disagree than trade labels like alarmist or denier."
+    }
+  ]
+}

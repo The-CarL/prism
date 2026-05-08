@@ -1,0 +1,24 @@
+{
+  "prompt": "Explain why the sky is blue to a skeptical 10-year-old.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "The sky looks blue because sunlight is made of many colors, and the air scatters blue light more easily than red light.\n\nThat scattered blue light comes at your eyes from every direction, so the whole sky seems blue."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The sky appears blue because sunlight contains all colors, and tiny molecules in the air scatter shorter blue wavelengths more than longer red ones.\n\nBecause blue light is scattered around the atmosphere, it reaches your eyes from across the sky."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Sunlight has every color mixed together. Air molecules scatter the shorter blue wavelengths more strongly than red wavelengths.\n\nThat blue light bounces around and reaches your eyes from many directions, making the sky look blue."
+    }
+  ]
+}
