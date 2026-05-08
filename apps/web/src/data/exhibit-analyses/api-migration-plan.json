@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers recommend adding GraphQL as a bounded, parallel capability for the analytics dashboard rather than replacing REST, with explicit protection for existing mobile clients. They differ mainly in sequencing detail, operational controls, concreteness of schema guidance, and the anti-patterns they emphasize. OpenAI is compact and technically focused, Anthropic is more week-by-week and risk-management oriented, and Google is phased around vertical delivery and gradual rollout.",
+  "keyTakeaways": [
+    "All providers frame GraphQL as additive, not a REST replacement.",
+    "All emphasize preserving REST/mobile compatibility during the six-month window.",
+    "Anthropic gives the most explicit week-by-week schedule.",
+    "OpenAI highlights resolver performance and GraphQL-specific safeguards.",
+    "Google emphasizes vertical slicing and gradual rollout."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Concise facade plan",
+      "summary": "Frames the work as a GraphQL facade rather than a migration, groups the eight weeks into three phases, and stresses technical controls such as query limits, persisted queries, N+1 monitoring, cache metrics, and REST contract tests."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Detailed risk-managed rollout",
+      "summary": "Presents an additive bounded-read approach with a clear week-by-week sequence, compatibility inventory, success metrics, authorization, load testing, rollback planning, alerts, and an explicit decision point about future GraphQL expansion."
+    },
+    {
+      "provider": "google",
+      "headline": "Parallel vertical-delivery plan",
+      "summary": "Uses a numbered phase plan rather than week allocations, emphasizes building one dashboard page end to end, freezing REST contracts, avoiding risky shared code, and launching gradually from internal use to selected customers."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Sequencing granularity",
+      "summary": "OpenAI groups the eight weeks into broad multi-week phases, Anthropic breaks the work into more explicit weekly milestones, and Google uses numbered phases without mapping most steps to specific weeks. This affects how directly each answer can be converted into a startup execution schedule.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Weeks 1-2:",
+          "label": "Grouped phases",
+          "kind": "structure"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "- Week 1:",
+          "label": "Weekly milestone",
+          "kind": "structure"
+        },
+        {
+          "provider": "google",
+          "quote": "Recommended plan:",
+          "label": "Phase list",
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "title": "Different risk-control emphasis",
+      "summary": "OpenAI leans into GraphQL runtime and resolver performance controls, Anthropic adds broader operational safety measures like rollback and disablement, and Google emphasizes platform safeguards such as rate limits, timeouts, and reducing shared-code risk.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "N+1 patterns, cache hit rates",
+          "label": "Resolver performance",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "make the GraphQL service easy to disable",
+          "label": "Disable switch",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "rate limits as the REST API",
+          "label": "Rate limiting",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Schema guidance concreteness",
+      "summary": "OpenAI states the schema principle abstractly, Anthropic gives example analytics questions and business concepts, and Google provides concrete type-name examples. The difference changes how much schema-design scaffolding the startup gets.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Define schema from product questions, not from database tables.",
+          "label": "Schema principle",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "retention, activation funnels, account health, revenue cohorts",
+          "label": "Analytics examples",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "AccountHealth, UsageCohort, FunnelStep, and RevenueSegment",
+          "label": "Type examples",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Anti-patterns vary",
+      "summary": "Each provider names a different set of things not to do: OpenAI focuses on avoiding generated/database-shaped graphs and resolver business-logic duplication, Anthropic warns against wholesale rewrites and overbroad schemas, and Google adds schema-first perfectionism and dual writes.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "do not rebuild business logic inside resolvers",
+          "label": "Resolver logic warning",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Do not attempt a wholesale API rewrite",
+          "label": "Rewrite warning",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "avoid schema-first perfectionism",
+          "label": "Perfectionism warning",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Additive GraphQL introduction",
+      "summary": "All providers reject a full REST-to-GraphQL replacement and instead recommend a parallel or bounded GraphQL layer for the dashboard. This aligns with the compatibility and eight-week constraints.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "adding a GraphQL facade",
+          "label": "Facade framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "The safest plan is an additive one.",
+          "label": "Additive framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "a parallel layer for the new dashboard",
+          "label": "Parallel framing",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "REST and mobile protection",
+      "summary": "All providers explicitly preserve REST contracts for current clients and avoid forcing mobile migration during the compatibility window. This directly addresses the user's six-month non-breaking constraint.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "leaving mobile untouched",
+          "label": "Mobile untouched",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "preserve REST contracts",
+          "label": "REST preservation",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "freeze the REST contracts used by mobile",
+          "label": "REST freeze",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Dashboard-bounded schema",
+      "summary": "All providers constrain the initial GraphQL scope to analytics/dashboard needs rather than exposing the whole backend or database. This keeps the scope realistic for a four-engineer team and an eight-week window.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "small GraphQL boundary around dashboard read models",
+          "label": "Small boundary",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "bounded read API for the analytics dashboard",
+          "label": "Bounded read API",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "dashboard-oriented types",
+          "label": "Dashboard schema",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Gradual validation before expansion",
+      "summary": "All providers recommend some form of beta, dogfooding, selected rollout, or correctness validation before expanding GraphQL beyond the dashboard. This reduces launch and data-quality risk.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "run the dashboard in beta",
+          "label": "Beta phase",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "internal dashboard dogfood",
+          "label": "Dogfood phase",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Launch gradually: internal use, then selected customers",
+          "label": "Gradual rollout",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "I would not frame this as a REST-to-GraphQL migration yet.",
+      "label": "Not a migration",
+      "kind": "claim"
+    },
+    {
+      "provider": "openai",
+      "quote": "add query depth, cost limits, and persisted queries",
+      "label": "GraphQL safeguards",
+      "kind": "constraint"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "Risk controls matter more than elegance here",
+      "label": "Risk-first tone",
+      "kind": "style"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "Week 7: beta with a small user group and rollback plan.",
+      "label": "Rollback plan",
+      "kind": "constraint"
+    },
+    {
+      "provider": "google",
+      "quote": "Build vertically: implement one dashboard page end to end",
+      "label": "Vertical slice",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "The eight-week goal should be a reliable analytics dashboard, not a platform migration.",
+      "label": "Scope control",
+      "kind": "constraint"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing outputs.",
+    "The comparison is based only on observable wording and structure in the raw outputs, not on external correctness or implementation feasibility.",
+    "None of the outputs gives detailed staffing assignments for the four engineers or a day-by-day delivery plan."
+  ],
+  "createdAt": "2026-05-07T19:32:28.794Z"
+}

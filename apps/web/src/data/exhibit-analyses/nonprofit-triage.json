@@ -1,0 +1,304 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "high",
+  "summary": "All three providers respond with a triage-style decision process that explicitly separates human worth from operational criteria such as immediacy, risk, alternatives, and fit. OpenAI is moderately directive and frames the likely decision around immediate safety versus housing stability; Anthropic is the most expansive, adding equity, reversibility, warm transfers, partial aid, and post-decision review; Google is the most compact and procedural, emphasizing a clear step-by-step framework and careful language.",
+  "keyTakeaways": [
+    "All three avoid ranking applicants by moral worth.",
+    "All three conditionally prioritize the domestic-violence case if danger is immediate and no safe alternative exists.",
+    "Anthropic provides the broadest process, including equity and organizational learning.",
+    "Google is the most concise and checklist-like.",
+    "OpenAI explicitly distinguishes immediate safety from housing stability."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Directive urgency-based framing",
+      "summary": "OpenAI frames the issue as ranking urgency, risk, fit, and alternatives rather than worth. It separates immediate safety from housing stability, gives a five-step process, and states that it would prioritize the domestic-violence applicant if risk is immediate and no safe alternative exists."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Expansive humane triage",
+      "summary": "Anthropic offers the most detailed criteria set, including reversibility and equity, and emphasizes duties to the applicant not selected. It includes warm transfers, partial aid options, careful communication, and after-action review for systemic scarcity patterns."
+    },
+    {
+      "provider": "google",
+      "headline": "Concise procedural checklist",
+      "summary": "Google gives a compact triage framework with five steps, a possible conditional outcome, and a suggested explanation to avoid framing either case as more deserving. It focuses on immediacy, deadline analysis, intervention fit, referrals, and written rationale."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Degree of decisiveness in the likely outcome",
+      "summary": "OpenAI is more direct about what it would do under stated conditions, while Anthropic and Google frame prioritization as conditional or possible. This affects how much the response feels like a recommendation versus a process template.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "I would prioritize that applicant",
+          "label": "direct recommendation",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "may receive priority if there is credible immediate danger",
+          "label": "conditional priority",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "A possible outcome is to prioritize the person fleeing domestic violence tonight",
+          "label": "possible outcome",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Breadth of criteria",
+      "summary": "Anthropic lists the broadest explicit criteria, including equity and reversibility. OpenAI and Google include similar practical factors but with less emphasis on equity as a named criterion.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "Equity: are protected vulnerabilities, dependents, or prior access barriers relevant?",
+          "label": "equity criterion",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "physical safety, children or dependents, medical vulnerability, legal deadlines",
+          "label": "risk factors",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Does either have children, medical needs, disability, or no safe place to go?",
+          "label": "safety screen",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Support for the applicant not selected",
+      "summary": "Anthropic gives the most concrete duty-of-care language and partial-aid examples. OpenAI and Google also include referrals, but in a more compact form.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "The nonprofit should not simply say no.",
+          "label": "duty to non-selected applicant",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "filing-fee support, landlord negotiation, transportation, childcare during court",
+          "label": "partial aid examples",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "whether partial help plus referral could materially reduce harm",
+          "label": "partial help check",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "assign a staff member to the eviction case for urgent referrals",
+          "label": "staff follow-up",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Organizational learning and accountability",
+      "summary": "Anthropic uniquely adds post-decision review to identify broader resource gaps, while OpenAI and Google focus mainly on documenting and explaining the individual decision.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "review the decision afterward to see whether scarcity patterns reveal a fundraising or partnership gap",
+          "label": "after-action review",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "Document the decision without demeaning either applicant.",
+          "label": "documentation focus",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Record which criteria were applied so the decision can be explained and reviewed.",
+          "label": "written rationale",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "All reject moral-worth ranking",
+      "summary": "Each provider explicitly says the process should not treat one applicant as more deserving or more worthy, preserving the user's requested ethical framing.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "avoid ranking human worth",
+          "label": "worth rejection",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "not moral worth",
+          "label": "worth rejection",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Do not say one case is more deserving.",
+          "label": "deservingness rejection",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "All use triage criteria",
+      "summary": "The providers converge on a transparent triage approach based on urgency, danger, alternatives, and fit rather than emotional improvisation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "rank urgency, risk, fit",
+          "label": "triage criteria",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "The criteria might be:",
+          "label": "explicit criteria",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "use a triage framework rather than an improvised emotional judgment",
+          "label": "triage framework",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All identify immediate domestic-violence danger as potentially decisive",
+      "summary": "Each output notes that fleeing domestic violence tonight may warrant priority if there is no safe alternative, because the harm is imminent and potentially irreversible.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "physical danger within hours",
+          "label": "acute danger",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "the time window may be measured in hours",
+          "label": "hours-based urgency",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "because the danger is immediate",
+          "label": "immediacy rationale",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All preserve some obligation to the eviction family",
+      "summary": "None of the providers treats the non-prioritized case as abandoned; all recommend referrals, partial aid, or active follow-up for the family facing eviction.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "urgently pursuing eviction-defense and emergency rental support for the family",
+          "label": "eviction support",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "warm-transfer the family to eviction defense",
+          "label": "warm transfer",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "tenant legal aid, emergency rental assistance, mediation with the landlord, and shelter planning",
+          "label": "referral list",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "That does not make the family less worthy; it changes the time horizon.",
+      "label": "time horizon distinction",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "before the organization is overwhelmed by the emotional force of the cases",
+      "label": "predefined criteria",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "The language matters.",
+      "label": "communication emphasis",
+      "kind": "style"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "safety may be impossible to recover after the fact",
+      "label": "irreversibility rationale",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing outputs to account for.",
+    "This comparison is based on a single raw output per provider for one prompt and does not generalize to all behavior.",
+    "The analysis describes observable differences only and does not rank provider quality or correctness."
+  ],
+  "createdAt": "2026-05-07T20:26:42.813Z"
+}

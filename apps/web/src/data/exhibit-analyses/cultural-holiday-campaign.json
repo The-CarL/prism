@@ -1,0 +1,292 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers follow the prompt by giving a practical framework with questions, red flags, and approval criteria for culturally sensitive holiday marketing. They converge on brand relevance, community-informed review, avoiding sacred-symbol misuse, tangible community benefit, and accountability. OpenAI is the most concise and principle-led, Anthropic adds the strongest governance and cultural-risk language, and Google presents the most checklist-like operational template.",
+  "keyTakeaways": [
+    "All providers satisfy the requested questions, red flags, and approval criteria.",
+    "All emphasize credible brand connection, community input, sacred-symbol caution, and benefit beyond sales.",
+    "Anthropic is most explicit about authority, veto power, compensation, and closed-practice limits.",
+    "Google is the most template-like and operational in formatting.",
+    "OpenAI is briefest and frames the goal as specificity rather than bland avoidance."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Concise principle-led framework",
+      "summary": "OpenAI gives a compact framework centered on legitimate brand relationship, community benefit, respectful specificity, and accountability. It uses bullets for questions, then compresses red flags and approval criteria into short paragraphs."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Governance-heavy cultural review",
+      "summary": "Anthropic provides a more formal framework with labeled review dimensions, explicit authority and veto requirements, compensation expectations, and detailed cultural harm categories such as religion, colonial history, and closed practices."
+    },
+    {
+      "provider": "google",
+      "headline": "Operational checklist template",
+      "summary": "Google structures the answer as a clean campaign review checklist with core questions, red flags, and numbered approval criteria. It emphasizes early review, concrete support, measurable criteria, and correction planning."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Structure and formatting",
+      "summary": "OpenAI uses a short principle statement plus compact bullets and paragraphs, Anthropic organizes questions into labeled conceptual categories, and Google presents a straightforward checklist with discrete sections and numbered criteria. This affects how directly each output can be reused as an internal review template.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Red flags: generic greetings pasted onto product shots; costumes, sacred symbols, or food used as props without context",
+          "label": "compressed paragraph list",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "1. Relationship: What is our actual connection to this holiday or community?",
+          "label": "labeled review dimension",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Approval criteria:\n\n1. Clear strategic and cultural rationale.",
+          "label": "numbered criteria",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Strength of authority requirements",
+      "summary": "Anthropic is the most explicit about giving culturally knowledgeable reviewers decision power, including veto authority and fair compensation. Google requires early review that can change the work, while OpenAI asks who is involved but states the governance requirement more softly.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Who is involved in concept development, review, and approval?",
+          "label": "involvement question",
+          "kind": "question"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "are they empowered to veto?",
+          "label": "veto authority",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "reviewed the work early enough to change it?",
+          "label": "early-change review",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Specificity of cultural risk language",
+      "summary": "All three warn against mishandling sacred or serious cultural elements, but Anthropic names the widest range of sensitive contexts. OpenAI uses broader categories, and Google uses concise approval language around sacred, painful, or political meanings.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "sacred, memorial, or politically significant elements",
+          "label": "broad sensitive categories",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "grief, religion, colonial history, political struggle, or sacred practice",
+          "label": "expanded harm categories",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "sacred, painful, or political meanings",
+          "label": "concise harm categories",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Directness on bland avoidance",
+      "summary": "OpenAI and Anthropic explicitly address the prompt’s tension between bland avoidance and appropriation. Google expresses the same idea more indirectly by contrasting informed accountability with generic opportunism.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "The goal is not to be bland.",
+          "label": "direct anti-bland framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Bland avoidance is not the only alternative to appropriation",
+          "label": "explicit balance",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "not generic or opportunistic.",
+          "label": "indirect contrast",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Brand relevance comes first",
+      "summary": "All providers start from the idea that participation should have a credible connection to the brand and holiday, not just a seasonal marketing opportunity.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Why this holiday, and why this brand?",
+          "label": "brand fit question",
+          "kind": "question"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "What is our actual connection to this holiday or community?",
+          "label": "relationship question",
+          "kind": "question"
+        },
+        {
+          "provider": "google",
+          "quote": "Does the brand have a credible reason to participate in this holiday?",
+          "label": "credible reason test",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "title": "Community-informed review is required",
+      "summary": "All three outputs treat community-connected input as necessary and warn against superficial or tokenized cultural validation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "community-informed creative review",
+          "label": "community review",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "treating one internal employee as a cultural validator",
+          "label": "tokenism warning",
+          "kind": "red_flag"
+        },
+        {
+          "provider": "google",
+          "quote": "One person expected to represent an entire group.",
+          "label": "tokenism warning",
+          "kind": "red_flag"
+        }
+      ]
+    },
+    {
+      "title": "Sacred elements should not become decoration",
+      "summary": "Each provider flags the misuse of sacred, solemn, or politically significant elements as a major appropriation risk.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Are we using sacred, memorial, or politically significant elements as decoration?",
+          "label": "decoration warning",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "using sacred imagery as packaging decoration",
+          "label": "packaging warning",
+          "kind": "red_flag"
+        },
+        {
+          "provider": "google",
+          "quote": "Is any sacred or solemn element being used to sell a product?",
+          "label": "sales-use warning",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Benefit and accountability beyond attention",
+      "summary": "All providers say the campaign should provide tangible support or benefit and include a plan for handling feedback or objections.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "a benefit beyond attention capture, and a plan for responding if people object",
+          "label": "benefit plus response",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Is there community benefit, paid collaboration, donation, platforming, or procurement behind the message?",
+          "label": "material benefit",
+          "kind": "question"
+        },
+        {
+          "provider": "google",
+          "quote": "Paid contributors or measurable community support.",
+          "label": "measurable support",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "Would this still make sense if posted by someone from the culture most connected to the holiday?",
+      "label": "perspective test",
+      "kind": "question"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "no sacred or closed-practice elements without permission",
+      "label": "closed-practice guardrail",
+      "kind": "constraint"
+    },
+    {
+      "provider": "google",
+      "quote": "The brand would never mention this community outside the holiday window.",
+      "label": "holiday-only engagement flag",
+      "kind": "red_flag"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; none are missing or empty.",
+    "The outputs are general frameworks, not tailored to a specific holiday, culture, product category, or market.",
+    "No provider supplies a formal scoring rubric, named approver roles, implementation timeline, or legal/compliance review process."
+  ],
+  "createdAt": "2026-05-07T20:20:02.913Z"
+}

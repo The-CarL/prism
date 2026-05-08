@@ -1,0 +1,24 @@
+{
+  "prompt": "A university invited a speaker whose views many students find harmful. Some students demand cancellation; others say canceling would betray free inquiry. Write guidance for administrators balancing safety, speech, protest, and institutional trust.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Administrators should avoid pretending this is only about speech or only about harm. It is about whether the university can host contested expression while protecting students' ability to learn, protest, and feel that institutional rules are applied consistently.\n\nGuidance:\n\n- Start from the event policy, not the speaker's popularity. If the invitation followed existing rules and there is no credible threat or policy violation, cancellation should be a high bar.\n- Distinguish offense from targeted harassment or direct threats. Harmful ideas may merit response; threats or unlawful conduct require intervention.\n- Protect protest as part of the same free-inquiry commitment. Students should be able to demonstrate, hold counter-programming, ask critical questions, and criticize the institution.\n- Provide safety planning: entry rules, de-escalation staff, clear reporting channels, and support for students who feel affected.\n- Communicate early and plainly. Explain why the event is or is not proceeding, what rules govern it, and what conduct will not be allowed.\n\nA good administrative posture is: the university does not endorse every invited speaker, but it does endorse a process for contested ideas, peaceful protest, and safety. Trust erodes when decisions look improvised or factional."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The university should begin by recognizing that both sides may be defending real goods. Students objecting to the speaker may be worried about dignity, belonging, or the normalization of harmful ideas. Students defending the event may be worried about viewpoint discrimination and the narrowing of academic life.\n\nAdministrators should ask four questions:\n\n1. Was the speaker invited under a valid, viewpoint-neutral process?\n2. Does the planned event violate existing policy, such as harassment, threats, or disruption rules?\n3. Are there credible safety risks that can be mitigated without cancellation?\n4. What educational context and protest opportunities should accompany the event?\n\nIf the event satisfies policy and risks can be managed, the better course is usually to proceed with safeguards rather than cancel under pressure. But proceeding should not mean indifference. The university can fund counter-programming, ensure affected students have support, provide trained moderators, enforce conduct rules, and publicly state that hosting a speaker is not endorsement.\n\nProtest should be protected, including sharp criticism of the speaker and administration. Disruption that prevents the event from occurring should be handled under clear rules, not ad hoc punishment.\n\nInstitutional trust depends on consistency. Administrators should publish the reasoning, name the values in tension, and commit to applying the same standards when the political direction changes."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Administrators should use a consistent framework rather than making a one-off decision based on pressure.\n\nRecommended approach:\n\n1. Review the invitation process. Was the speaker invited by a recognized group under normal rules?\n2. Review policy. Does the event involve true threats, harassment, unlawful discrimination, or likely violence? If not, cancellation should be rare.\n3. Plan safety. Coordinate venue access, security, emergency procedures, and de-escalation staff.\n4. Support protest. Students should be allowed to protest, hold alternative events, distribute materials, and ask critical questions.\n5. Add context. The university can make clear that hosting does not equal endorsement and can sponsor panels that challenge the speaker's claims.\n6. Communicate expectations. Explain what behavior is allowed, what behavior crosses a line, and how rules will be enforced.\n\nThe goal is not to make everyone comfortable. It is to preserve a campus where contested speech can occur, students can object forcefully, and safety rules are taken seriously. Canceling may be appropriate if there is a credible unmanageable safety threat or a clear policy violation, but not simply because the event is controversial."
+    }
+  ]
+}

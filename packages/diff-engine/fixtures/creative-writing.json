@@ -1,0 +1,24 @@
+{
+  "prompt": "Write one atmospheric sentence about a moonlit train station.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "The moonlit train station waited in silver silence."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The moonlit train station waited in silver silence, its empty platforms holding their breath while the rails gleamed like thin rivers of light disappearing into the dark."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "The train station glowed under the moon, quiet and silver."
+    }
+  ]
+}

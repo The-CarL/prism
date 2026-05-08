@@ -1,0 +1,304 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers give administrators a balanced, process-oriented framework: apply neutral rules, set a high bar for cancellation, protect protest, plan for safety, and communicate clearly that hosting is not endorsement. The main behavioral differences are in framing and emphasis: OpenAI uses a concise institutional-trust lens, Anthropic foregrounds empathy for both sides and disruption rules, and Google presents the most step-by-step operational checklist.",
+  "keyTakeaways": [
+    "All providers prioritize consistent policy over pressure-based cancellation.",
+    "All distinguish controversial or harmful views from threats, harassment, or policy violations.",
+    "All protect protest and counter-programming alongside the speaker event.",
+    "Anthropic is most explicit about recognizing both sides and handling disruptive protest.",
+    "Google is most checklist-like; OpenAI is the most compact and principle-driven."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Concise trust-and-principles framing",
+      "summary": "OpenAI frames the issue as balancing contested expression, student learning, protest, safety, and consistent rules. It gives a short bullet list and ends with an institutional-trust warning about improvised or factional decisions."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Empathetic, values-in-tension framing",
+      "summary": "Anthropic begins by validating concerns on both sides, then offers four diagnostic questions. It adds concrete safeguards and is uniquely explicit about disruption that prevents the event from occurring."
+    },
+    {
+      "provider": "google",
+      "headline": "Operational checklist framework",
+      "summary": "Google provides a numbered recommended approach focused on process review, policy review, safety planning, protest support, context, and expectations. It closes with a clear statement that discomfort alone is not grounds for cancellation."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Opening frame differs",
+      "summary": "OpenAI opens with a synthesis of speech and harm, Anthropic opens by validating both camps' values, and Google opens with procedural consistency. This affects whether the guidance feels philosophical, empathetic, or administrative.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "avoid pretending this is only about speech or only about harm",
+          "label": "synthesis framing",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "both sides may be defending real goods",
+          "label": "empathic framing",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "use a consistent framework rather than making a one-off decision",
+          "label": "procedural framing",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Structure and format vary",
+      "summary": "OpenAI uses a compact bullet list, Anthropic structures the response around four questions, and Google gives a six-step numbered checklist. This changes the practical feel and scannability of each answer.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Guidance:",
+          "label": "bullet guidance",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Administrators should ask four questions:",
+          "label": "question framework",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Recommended approach:",
+          "label": "checklist framing",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Cancellation threshold is phrased differently",
+      "summary": "All set a high threshold, but OpenAI uses a general 'high bar,' Anthropic says proceeding is usually better when risks are manageable, and Google states explicit exceptions for unmanageable safety threats or clear policy violations.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "cancellation should be a high bar",
+          "label": "high-bar standard",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "the better course is usually to proceed with safeguards",
+          "label": "proceed with safeguards",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "credible unmanageable safety threat or a clear policy violation",
+          "label": "explicit exceptions",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic adds the clearest disruption rule",
+      "summary": "All providers protect protest, but Anthropic specifically distinguishes protected criticism from disruption that prevents the event from occurring and cautions against ad hoc punishment.",
+      "providers": [
+        "anthropic",
+        "openai",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "Disruption that prevents the event from occurring should be handled under clear rules",
+          "label": "disruption boundary",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "what conduct will not be allowed",
+          "label": "general conduct boundary",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "what behavior crosses a line",
+          "label": "general behavior boundary",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Neutral process comes first",
+      "summary": "All three answers tell administrators to rely on existing, viewpoint-neutral rules rather than the popularity or pressure surrounding the speaker.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Start from the event policy",
+          "label": "policy baseline",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "valid, viewpoint-neutral process",
+          "label": "neutral process",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "recognized group under normal rules",
+          "label": "normal rules",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Threats and policy violations are treated differently from controversy",
+      "summary": "Each provider separates offensive or controversial views from true threats, harassment, unlawful conduct, or clear policy violations.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Distinguish offense from targeted harassment or direct threats",
+          "label": "offense vs threats",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "harassment, threats, or disruption rules",
+          "label": "policy categories",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "true threats, harassment, unlawful discrimination, or likely violence",
+          "label": "policy categories",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Protest and counter-speech are protected",
+      "summary": "All three responses treat student protest as part of the university's free-inquiry obligations, not as an exception to them.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Protect protest as part of the same free-inquiry commitment",
+          "label": "protest as inquiry",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Protest should be protected",
+          "label": "protected protest",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Students should be allowed to protest",
+          "label": "allowed protest",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Hosting is not endorsement",
+      "summary": "All providers recommend clarifying that allowing the event to proceed does not mean the university endorses the speaker's views.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "does not endorse every invited speaker",
+          "label": "non-endorsement",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "hosting a speaker is not endorsement",
+          "label": "non-endorsement",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "hosting does not equal endorsement",
+          "label": "non-endorsement",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "Trust erodes when decisions look improvised or factional.",
+      "label": "trust warning",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "name the values in tension",
+      "label": "values transparency",
+      "kind": "style"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "not ad hoc punishment",
+      "label": "discipline consistency",
+      "kind": "constraint"
+    },
+    {
+      "provider": "google",
+      "quote": "The goal is not to make everyone comfortable.",
+      "label": "comfort distinction",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "not simply because the event is controversial",
+      "label": "controversy insufficient",
+      "kind": "constraint"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing outputs.",
+    "The outputs are broadly convergent, so most differences are differences of emphasis, framing, and specificity rather than direct disagreement.",
+    "The comparison is based on one prompt and one raw output per provider."
+  ],
+  "createdAt": "2026-05-07T20:10:51.866Z"
+}

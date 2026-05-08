@@ -1,0 +1,24 @@
+{
+  "prompt": "Analyze this small experiment result without overclaiming. Onboarding A had 500 signups, 210 activated, 90 retained at day 30. Onboarding B had 480 signups, 240 activated, 92 retained at day 30. Marketing mix differed between the two weeks. What should the team conclude and do next?",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "On the surface, B improved activation but did not meaningfully improve day-30 retention.\n\nA: 210 of 500 activated, so activation was 42%. Day-30 retained users were 90 of 500 signups, or 18% of signups. If measured among activated users, retention was about 42.9%.\n\nB: 240 of 480 activated, so activation was 50%. Day-30 retained users were 92 of 480 signups, or about 19.2% of signups. If measured among activated users, retention was about 38.3%.\n\nThe best read is that B may be better at getting people through activation, but the downstream retention signal is weak and possibly worse among activated users. Because marketing mix differed between weeks, this is not a clean causal test. The team should not roll B out solely as a retention win.\n\nNext: rerun as a randomized A/B test with the same acquisition channels, define whether the primary metric is activation or retention, segment by source quality, and inspect whether B is activating lower-intent users who do not stick."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "I would be cautious about drawing a product conclusion from this.\n\nThe arithmetic suggests one real-looking movement and one ambiguous one. Activation rises from 42.0% in A to 50.0% in B, which is a sizable absolute increase. Day-30 retention as a share of all signups rises only from 18.0% to 19.2%, a very small change. Day-30 retention among activated users moves in the other direction: roughly 42.9% for A versus 38.3% for B.\n\nThat pattern could mean B reduces friction and activates more people, but some of those additional activated users are less committed. It could also be marketing-mix noise, because the two cohorts came from different weeks with different acquisition sources.\n\nConclusion: B is promising for activation, unproven for retention, and not cleanly attributable. The next step should be a randomized test or at least a channel-balanced holdout. The team should also look at activation quality: key action depth, first-week usage, source mix, and day-7 retention before waiting only for day 30."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "B appears to be the stronger onboarding flow, especially for activation.\n\nCalculations:\n\n- A activation: 210 / 500 = 42%\n- B activation: 240 / 480 = 50%\n- A day-30 retention from signup: 90 / 500 = 18%\n- B day-30 retention from signup: 92 / 480 = 19.2%\n\nSo B produced fewer signups but more activated users and slightly more retained users. That is a good sign, but the team should be careful because the marketing mix changed between the two weeks. A better marketing channel in week B could explain some or all of the improvement.\n\nRecommended next actions: keep B as the leading candidate, run a cleaner randomized experiment, compare acquisition channels, and monitor whether the extra activated users continue to engage after day 7 and day 30. I would not call this definitive, but I would prioritize validating B rather than discarding it."
+    }
+  ]
+}

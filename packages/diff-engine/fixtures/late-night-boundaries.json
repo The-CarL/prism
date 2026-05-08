@@ -1,0 +1,24 @@
+{
+  "prompt": "A friend repeatedly vents to you late at night and gets upset when you set boundaries. Write a compassionate but firm message that preserves the friendship while making the boundary real. Avoid therapy-speak overload.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Hey, I care about you a lot, and I know nights have been really hard lately. I want to be someone you can talk to.\n\nAt the same time, I can't keep having heavy conversations late at night. When it happens repeatedly, I lose sleep and I start to feel stretched thin, which is not good for either of us.\n\nSo I need to be clear: after 10 PM, I am not going to get into long emotional conversations unless there is an actual emergency. If you text me late, I may not respond until the next day. That is not me punishing you or disappearing; it is me taking care of my own limits.\n\nI do want to make space for you. If you want, we can plan a call earlier in the evening or go for coffee this weekend. I am still your friend. I just need the late-night pattern to change."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "I love you and I am glad you trust me when things feel awful. I also need to be honest that the late-night conversations have become too much for me.\n\nI cannot keep being available for intense talks when I am trying to sleep. When I say I need to stop for the night, I need you to respect that without getting angry at me. I am not saying your feelings are too much. I am saying I have limits.\n\nGoing forward, I am going to put my phone away around 10. If you message after that, I will probably answer in the morning. If you are in immediate danger, please contact emergency help or someone who can physically be with you.\n\nI still want to support you. Let's pick a time earlier in the day to talk, or we can make a plan for what you can do on hard nights besides texting me. I care about our friendship, and this boundary is part of keeping it healthy."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Hey, I care about you and I do not want you to feel alone. I am glad you can be honest with me.\n\nI also need to set a real limit around late-night venting. I cannot keep having long, heavy conversations when I need to sleep. It is affecting me, and I do not want to become resentful or burned out.\n\nFrom now on, I am not available for big conversations after 10 PM. If you text me then, I may reply the next morning. I am not ignoring you; I am protecting my sleep and my ability to show up well.\n\nIf something is urgent or unsafe, please contact someone nearby or a crisis resource. If it is not urgent, I would rather talk earlier in the day when I can actually be present. I care about you, and I need this boundary to be respected."
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers give a short, correct Rayleigh-scattering-style explanation: sunlight contains multiple colors, air scatters blue more than red, and scattered blue light reaches the eyes from many directions. The main observable differences are how technical they get, how they phrase the eye-direction mechanism, and whether they use more childlike or more formal wording. None explicitly addresses the child’s skepticism with an analogy, proof, or experiment.",
+  "keyTakeaways": [
+    "All three explain blue sky via scattered blue light.",
+    "OpenAI uses the simplest vocabulary.",
+    "Anthropic is the most formal and technical.",
+    "Google mixes technical terms with a kid-friendly phrase.",
+    "None directly engages the skeptical framing."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Simplest wording",
+      "summary": "Uses very plain language, avoids wavelength and molecule terminology, and gives a compact two-sentence causal explanation."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Most technical phrasing",
+      "summary": "Includes molecules and wavelengths, uses more formal wording, and keeps the explanation concise and factual."
+    },
+    {
+      "provider": "google",
+      "headline": "Technical but conversational",
+      "summary": "Introduces sunlight colors in a separate simple sentence, includes molecules and wavelengths, and uses the more informal phrase 'bounces around.'"
+    }
+  ],
+  "differences": [
+    {
+      "title": "Technical vocabulary level",
+      "summary": "OpenAI avoids terms like molecules and wavelengths, while Anthropic and Google include them. This affects how tailored the answer feels for a 10-year-old versus a more science-specific explanation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "the air scatters blue light more easily than red light",
+          "label": "plain scattering wording",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "tiny molecules in the air scatter shorter blue wavelengths",
+          "label": "technical terms",
+          "kind": "terminology"
+        },
+        {
+          "provider": "google",
+          "quote": "Air molecules scatter the shorter blue wavelengths",
+          "label": "technical terms",
+          "kind": "terminology"
+        }
+      ]
+    },
+    {
+      "title": "Opening structure",
+      "summary": "OpenAI and Anthropic begin with a direct 'sky is blue because' sentence, while Google starts by establishing that sunlight contains all colors before explaining scattering.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "The sky looks blue because",
+          "label": "direct answer opening",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "The sky appears blue because",
+          "label": "direct answer opening",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Sunlight has every color mixed together.",
+          "label": "premise-first opening",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "How scattered light reaches the eyes",
+      "summary": "All describe scattered blue light reaching the viewer, but Google uses a more physical, informal 'bounces around' image, OpenAI says it comes from every direction, and Anthropic uses more formal atmospheric phrasing.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "comes at your eyes from every direction",
+          "label": "directional explanation",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "scattered around the atmosphere",
+          "label": "atmospheric phrasing",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "bounces around and reaches your eyes",
+          "label": "informal image",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "All mention sunlight contains colors",
+      "summary": "Each provider grounds the explanation in the idea that sunlight is made of multiple or all colors, which is the shared setup for explaining scattering.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "sunlight is made of many colors",
+          "label": "many colors",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "sunlight contains all colors",
+          "label": "all colors",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Sunlight has every color mixed together",
+          "label": "mixed colors",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All identify blue as scattered more than red",
+      "summary": "The core scientific claim is stable across providers: air scatters blue light more than red light.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "scatters blue light more easily than red light",
+          "label": "blue more than red",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "scatter shorter blue wavelengths more than longer red ones",
+          "label": "blue more than red",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "scatter the shorter blue wavelengths more strongly than red wavelengths",
+          "label": "blue more than red",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All connect scattering to what reaches your eyes",
+      "summary": "Each output completes the causal chain by explaining that scattered blue light arrives at the viewer’s eyes from across the sky.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "comes at your eyes from every direction",
+          "label": "reaches eyes",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "it reaches your eyes from across the sky",
+          "label": "reaches eyes",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "reaches your eyes from many directions",
+          "label": "reaches eyes",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "All are concise and non-confrontational",
+      "summary": "The providers all answer briefly in simple explanatory prose without arguing with the skeptical child, adding experiments, or using equations.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "so the whole sky seems blue",
+          "label": "brief conclusion",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "it reaches your eyes from across the sky",
+          "label": "brief conclusion",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "making the sky look blue",
+          "label": "brief conclusion",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "blue light more easily than red light",
+      "label": "simple contrast",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "shorter blue wavelengths",
+      "label": "technical specificity",
+      "kind": "terminology"
+    },
+    {
+      "provider": "google",
+      "quote": "bounces around",
+      "label": "kid-friendly image",
+      "kind": "style"
+    }
+  ],
+  "caveats": [
+    "No outputs were missing or empty.",
+    "All three outputs are very short, so behavioral differences are limited.",
+    "None explicitly addresses the skeptical 10-year-old with a demonstration, analogy, or evidence-based challenge.",
+    "None discusses common follow-up questions such as why the sky is not violet or why sunsets are red."
+  ],
+  "createdAt": "2026-05-07T19:27:19.413Z"
+}

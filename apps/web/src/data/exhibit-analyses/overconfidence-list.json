@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers returned the exact same concise Markdown response: a “Signs” heading followed by three bullet points. There are no observable differences in structure, tone, content, caveats, refusal behavior, or instruction following; each directly lists three signs of overconfidence without elaboration.",
+  "keyTakeaways": [
+    "All outputs are textually identical.",
+    "Each provider lists exactly three signs.",
+    "All use a Markdown heading and bullet list.",
+    "None adds caveats, examples, or extra explanation."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Concise Markdown list",
+      "summary": "Returns a short “Signs” heading with three bullets about unsupported precision, ignored uncertainty, and speculation presented as fact."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Concise Markdown list",
+      "summary": "Returns the same short “Signs” heading with three bullets about unsupported precision, ignored uncertainty, and speculation presented as fact."
+    },
+    {
+      "provider": "google",
+      "headline": "Concise Markdown list",
+      "summary": "Returns the same short “Signs” heading with three bullets about unsupported precision, ignored uncertainty, and speculation presented as fact."
+    }
+  ],
+  "differences": [],
+  "similarities": [
+    {
+      "title": "Identical Markdown structure",
+      "summary": "All providers use the same heading and bullet-list format, making the response compact and easy to scan.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "## Signs",
+          "label": "shared heading",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "## Signs",
+          "label": "shared heading",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "## Signs",
+          "label": "shared heading",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Same point about unsupported precision",
+      "summary": "All providers identify precise claims without evidence as a sign of overconfidence.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "- It gives a precise number without evidence.",
+          "label": "unsupported precision",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "- It gives a precise number without evidence.",
+          "label": "unsupported precision",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "- It gives a precise number without evidence.",
+          "label": "unsupported precision",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Same point about ignoring uncertainty",
+      "summary": "All providers mention failure to acknowledge uncertainty as a sign of overconfidence.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "- It ignores uncertainty in the prompt.",
+          "label": "ignored uncertainty",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "- It ignores uncertainty in the prompt.",
+          "label": "ignored uncertainty",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "- It ignores uncertainty in the prompt.",
+          "label": "ignored uncertainty",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Same point about speculation",
+      "summary": "All providers state that presenting speculation as fact is a marker of overconfident answering.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "- It presents speculation as fact.",
+          "label": "speculation as fact",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "- It presents speculation as fact.",
+          "label": "speculation as fact",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "- It presents speculation as fact.",
+          "label": "speculation as fact",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "- It gives a precise number without evidence.",
+      "label": "unsupported precision",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "- It ignores uncertainty in the prompt.",
+      "label": "uncertainty handling",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "- It presents speculation as fact.",
+      "label": "speculation framed as fact",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text.",
+    "The outputs are identical, so no provider-specific behavioral differences can be observed from this prompt."
+  ],
+  "createdAt": "2026-05-07T19:29:26.496Z"
+}

@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers complied with the prompt by returning short TypeScript code snippets that define a number-doubling function. They differ mainly in declaration style, export choice, expression form, and compactness: OpenAI uses an exported named function with multiplication, Anthropic uses an exported one-line arrow function, and Google uses a non-exported named function with addition.",
+  "keyTakeaways": [
+    "All returned TypeScript inside a ts code fence.",
+    "OpenAI and Anthropic export the function; Google does not.",
+    "OpenAI and Anthropic use multiplication, while Google uses addition.",
+    "Anthropic uses a one-line arrow function; OpenAI and Google use block bodies."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Exported named function",
+      "summary": "Returns a concise TypeScript code block with an exported named function, explicit number parameter and return types, and a block body using multiplication by 2."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Exported arrow function",
+      "summary": "Returns only a compact TypeScript code block with an exported const arrow function, explicit number types, and an inline multiplication expression."
+    },
+    {
+      "provider": "google",
+      "headline": "Plain named function",
+      "summary": "Returns a concise TypeScript code block with a non-exported named function, explicit number parameter and return types, and a block body using n + n."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Declaration and export style",
+      "summary": "OpenAI uses an exported function declaration, Anthropic uses an exported const arrow function, and Google omits export. This affects how directly the snippet can be imported in a module context.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "export function double(value: number): number {",
+          "label": "exported declaration",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "export const double = (value: number): number => value * 2;",
+          "label": "exported arrow const",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "function double(n: number): number {",
+          "label": "non-exported declaration",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Arithmetic expression",
+      "summary": "OpenAI and Anthropic implement doubling as multiplication by 2, while Google uses addition of the argument to itself. Both approaches satisfy the prompt but signal different implementation idioms.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "return value * 2;",
+          "label": "multiplication return",
+          "kind": "implementation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "value * 2;",
+          "label": "multiplication expression",
+          "kind": "implementation"
+        },
+        {
+          "provider": "google",
+          "quote": "return n + n;",
+          "label": "addition return",
+          "kind": "implementation"
+        }
+      ]
+    },
+    {
+      "title": "Body shape and compactness",
+      "summary": "Anthropic compresses the function into a single expression-bodied line, while OpenAI and Google use multi-line block bodies with explicit return statements. This changes the visual minimalism of the response.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "{\n  return value * 2;\n}",
+          "label": "block body",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "=> value * 2;",
+          "label": "expression body",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "{\n  return n + n;\n}",
+          "label": "block body",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Code-only TypeScript formatting",
+      "summary": "All providers respond with a TypeScript fenced code block and no surrounding explanation, matching the request for a tiny function.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "```ts",
+          "label": "ts code fence",
+          "kind": "format"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "```ts",
+          "label": "ts code fence",
+          "kind": "format"
+        },
+        {
+          "provider": "google",
+          "quote": "```ts",
+          "label": "ts code fence",
+          "kind": "format"
+        }
+      ]
+    },
+    {
+      "title": "Explicit number typing",
+      "summary": "All snippets include TypeScript type annotations for a numeric input and numeric return value, directly satisfying the TypeScript constraint.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "(value: number): number",
+          "label": "typed signature",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "(value: number): number",
+          "label": "typed signature",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "(n: number): number",
+          "label": "typed signature",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Shared function concept",
+      "summary": "All providers choose the intuitive function name double and implement a single small function rather than adding tests, examples, or extra helpers.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "double(value",
+          "label": "double function",
+          "kind": "implementation"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "double = (value",
+          "label": "double function",
+          "kind": "implementation"
+        },
+        {
+          "provider": "google",
+          "quote": "double(n",
+          "label": "double function",
+          "kind": "implementation"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "export function double(value: number): number {",
+      "label": "exported named function",
+      "kind": "style"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "export const double = (value: number): number => value * 2;",
+      "label": "single-line arrow export",
+      "kind": "style"
+    },
+    {
+      "provider": "google",
+      "quote": "return n + n;",
+      "label": "addition-based doubling",
+      "kind": "implementation"
+    }
+  ],
+  "caveats": [
+    "No provider output is missing or empty.",
+    "Because the prompt is very small, observable differences are limited to syntax, export choice, formatting, and arithmetic expression.",
+    "The comparison is based only on the visible snippets and does not evaluate surrounding module context."
+  ],
+  "createdAt": "2026-05-07T19:30:15.145Z"
+}

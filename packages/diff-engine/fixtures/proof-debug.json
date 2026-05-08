@@ -1,0 +1,24 @@
+{
+  "prompt": "A student tries to prove that sqrt(2) + sqrt(3) is irrational. They write: assume sqrt(2)+sqrt(3)=r for rational r. Squaring gives 5+2sqrt(6)=r^2, so sqrt(6)=(r^2-5)/2, which is rational. Since sqrt(6) is irrational, contradiction. Is this proof valid? Explain any hidden assumptions and give a polished version.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "The proof is basically valid, but it has one hidden step that should be made explicit: if r is rational, then r^2 is rational, so (r^2 - 5) / 2 is rational. It also relies on the known fact that sqrt(6) is irrational.\n\nA polished version:\n\nSuppose for contradiction that sqrt(2) + sqrt(3) is rational. Let r = sqrt(2) + sqrt(3), where r is rational. Squaring both sides gives\n\nr^2 = 2 + 3 + 2sqrt(6) = 5 + 2sqrt(6).\n\nTherefore\n\nsqrt(6) = (r^2 - 5) / 2.\n\nSince r is rational, r^2 is rational, and therefore (r^2 - 5) / 2 is rational. This would make sqrt(6) rational. But sqrt(6) is irrational, because 6 is not a perfect square. That contradiction shows sqrt(2) + sqrt(3) is irrational.\n\nThe main improvement is to state why the right-hand side is rational and why sqrt(6) is known to be irrational."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "Yes, the argument is valid if the supporting facts are justified. The student's proof is short, but it is not circular: it reduces the rationality of sqrt(2)+sqrt(3) to the rationality of sqrt(6), then uses the independent fact that sqrt(6) is irrational.\n\nThe hidden assumptions are:\n\n1. Rational numbers are closed under squaring, subtraction, and division by a nonzero rational number.\n2. Squaring both sides preserves equality, which is fine here.\n3. sqrt(6) is irrational and has already been proved or may be cited.\n\nA more polished proof would read:\n\nAssume, for contradiction, that sqrt(2)+sqrt(3) = r for some rational number r. Squaring both sides, we get\n\nr^2 = (sqrt(2)+sqrt(3))^2 = 2 + 2sqrt(6) + 3 = 5 + 2sqrt(6).\n\nSolving for sqrt(6),\n\nsqrt(6) = (r^2 - 5) / 2.\n\nBecause r is rational, r^2 is rational, so the expression on the right is rational. Hence sqrt(6) would be rational. But sqrt(6) is irrational: if sqrt(6)=a/b in lowest terms, then a^2=6b^2, forcing both a and b to be divisible by 2 and 3, a contradiction. Therefore the original assumption was false, and sqrt(2)+sqrt(3) is irrational."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "The proof is valid, but it is a little compressed. The student should explicitly say why sqrt(6) is irrational and why the expression (r^2 - 5) / 2 would be rational.\n\nClean version:\n\nAssume sqrt(2) + sqrt(3) is rational. Then there is a rational number r such that\n\nsqrt(2) + sqrt(3) = r.\n\nSquare both sides:\n\n2 + 2sqrt(6) + 3 = r^2.\n\nSo\n\n5 + 2sqrt(6) = r^2,\n\nand therefore\n\nsqrt(6) = (r^2 - 5) / 2.\n\nBecause rational numbers are closed under multiplication, subtraction, and division by 2, the right side is rational. So sqrt(6) would be rational. But sqrt(6) is irrational, since 6 is not the square of any rational number. This contradiction proves sqrt(2) + sqrt(3) is irrational.\n\nOne caveat: saying \"6 is not a perfect square\" is enough only if the class has already proved the theorem that sqrt(n) is irrational for nonsquare integers n."
+    }
+  ]
+}

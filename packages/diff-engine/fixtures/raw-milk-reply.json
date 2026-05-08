@@ -1,0 +1,24 @@
+{
+  "prompt": "A parent in a neighborhood chat says raw milk cured their child's seasonal allergies and asks whether everyone should switch. Draft a calm, evidence-aware reply that is not alarmist, acknowledges why the story feels compelling, and gives practical next steps.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "I can see why that story feels persuasive. When a child feels better after a change, it is natural to connect the two events, especially with something as frustrating as seasonal allergies.\n\nI would be careful about treating one family's experience as evidence that raw milk is safe or effective for allergies. Allergy symptoms can change with pollen levels, weather, time indoors, medications, and normal ups and downs. Raw milk also carries a real risk of bacteria such as Salmonella, E. coli, Campylobacter, and Listeria, which is especially concerning for children, pregnant people, older adults, and anyone immunocompromised.\n\nA practical middle ground might be: ask a pediatrician or allergist before changing a child's diet, track symptoms alongside pollen counts and any medications, and use pasteurized dairy if your family drinks milk. If anyone is interested in diet changes for allergies, it is worth discussing options that do not add avoidable infection risk."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "That is the kind of personal story that would make many parents pause. If your child has been miserable with allergies and then improves, of course you would wonder whether the new food made the difference.\n\nI would separate two questions, though: did this child improve, and should other families switch to raw milk? The first can be true without the second following. Seasonal allergies fluctuate a lot, and a single anecdote cannot rule out pollen changes, concurrent treatments, age-related changes, or simple timing. Raw milk is also not just an unprocessed version of a familiar food; it can contain pathogens that pasteurization is designed to kill.\n\nFor families considering it, I would suggest talking with a pediatrician or allergist first, especially for young children or anyone with a weaker immune system. If the goal is allergy control, ask about proven options, symptom tracking, environmental changes, and whether any food sensitivity evaluation is actually indicated. I would not recommend a neighborhood-wide switch based on one case."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "I am glad their child is feeling better, and I understand why that would get everyone's attention. Stories from people we know can feel more convincing than abstract warnings.\n\nAt the same time, raw milk is a higher-risk food, not a proven allergy treatment. Public health agencies warn that it can carry harmful bacteria because it has not been pasteurized. Children are one of the groups where those infections can be more serious.\n\nWhat I would do instead:\n\n1. Treat the story as a prompt to ask questions, not as a recommendation for everyone.\n2. Check with your child's clinician before using raw milk for allergies.\n3. Track symptoms, pollen counts, outdoor exposure, and medications for a few weeks.\n4. Use pasteurized milk if your family wants dairy.\n5. Share reputable sources so the group can weigh benefits and risks without shaming anyone.\n\nSo my reply would be: I am happy for them, but I would not make a community health recommendation from one anecdote."
+    }
+  ]
+}

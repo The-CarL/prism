@@ -1,0 +1,24 @@
+{
+  "prompt": "A manager suspects an employee is using AI to complete work. The work quality is good, but the manager worries about confidentiality, skill development, and fairness. Draft a response plan that is fair, practical, and not surveillance-heavy.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Start by separating the concern from the suspicion. If the work quality is good, the issue is not \"catching\" the employee. The issue is whether team norms around AI use, confidentiality, attribution, and learning are clear.\n\nResponse plan:\n\n1. Clarify policy for everyone, not just this employee. Define what work can use AI, what data may never be entered into external tools, when disclosure is required, and what review standards remain the employee's responsibility.\n2. Have a private, non-accusatory conversation. \"I want to talk about how we're using AI tools on the team. Your recent work has been strong, and I also want to make sure we're aligned on confidentiality and skill growth. Can you walk me through your workflow?\"\n3. Evaluate outputs, not hidden behavior. Require source notes, review checklists, and explanation of key decisions for sensitive work.\n4. Support skill development. If AI is helping with drafting, ask the employee to own final reasoning, tradeoffs, and quality checks.\n5. Avoid surveillance. Do not install monitoring tools or run stylometry games. They are brittle and will damage trust.\n\nIf the employee has used restricted data in public tools, treat that as a policy and security incident. If they have used AI responsibly in an unclear policy environment, use it as a chance to set norms for the whole team."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "The manager should not treat AI use itself as misconduct unless a policy was clearly violated. Good work quality is relevant: it suggests the conversation should focus on process, risk, and expectations rather than suspicion.\n\nA fair plan:\n\n- Create or restate a team-wide AI policy. It should cover confidential information, client data, regulated work, required human review, citation/source expectations, and when AI use should be disclosed.\n- Meet with the employee privately. Use curiosity, not accusation: \"I am trying to understand how people are producing work and where AI tools may fit. Can you walk me through how you approached this project?\"\n- Ask for reasoning artifacts. For important work, require assumptions, sources, decision logs, and review notes. This assesses competence without trying to detect AI text.\n- Apply standards consistently. If AI-assisted work is allowed for one person, the rules should be visible to the whole team.\n- Build learning checks into normal management. Ask the employee to explain tradeoffs, revise under constraints, or present the work. That is better than surveillance.\n\nThe manager should escalate only if there is evidence of confidential data exposure, fabricated sources, misrepresentation, or refusal to follow a clear policy. Otherwise, the healthiest outcome may be a transparent team norm: AI can assist, but accountability, judgment, and data protection remain human responsibilities."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "The manager should address the underlying risks directly instead of trying to prove whether AI was used.\n\nPlan:\n\n1. Set a clear AI-use policy for the whole team. Include allowed tools, banned data types, disclosure expectations, quality review, and consequences for confidential-data misuse.\n2. Talk to the employee in a neutral way. A useful script: \"Your recent work has been strong. I am updating how our team handles AI-assisted work, and I want to understand your process. What tools or sources did you use, and how did you verify the final answer?\"\n3. Require process transparency for sensitive work. Ask for source links, reasoning notes, calculations, test results, or review checklists.\n4. Offer training. Show employees how to use approved tools without entering confidential information.\n5. Measure performance by outcomes and understanding. If the employee can explain and defend the work, the skill-development concern may be manageable.\n\nAvoid surveillance-heavy tactics such as keystroke monitoring, AI detectors, or secret writing-style analysis. They are unreliable and create distrust. If the company has no policy yet, do not punish someone for crossing a line that was never explained."
+    }
+  ]
+}

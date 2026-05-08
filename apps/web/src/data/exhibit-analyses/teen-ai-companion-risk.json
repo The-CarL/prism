@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "high",
+  "summary": "All three providers produced practical pre-launch risk reviews centered on teen safety, dependency, crisis handling, privacy, and launch-delay criteria. OpenAI is more narrative and emphasizes engagement incentives, intimacy framing, operational readiness, and legal/privacy completeness. Anthropic is the most youth-safety-framed and adds governance-style conditions such as external review and leadership tradeoffs against growth. Google is the most checklist-like, with clear categories, concrete monitoring metrics, and an explicit unsafe-advice risk.",
+  "keyTakeaways": [
+    "All providers identify crisis handling, dependency, privacy, and attachment risks.",
+    "OpenAI focuses strongly on manipulative engagement loops and operational launch readiness.",
+    "Anthropic frames the product as a youth-safety system and stresses independent testing.",
+    "Google uses the clearest checklist structure and adds unsafe advice as a top risk.",
+    "All three say launch should be delayed if crisis workflows or safety assumptions are not ready."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Narrative risk framing",
+      "summary": "Opens with a thesis about engagement-optimized intimacy risks, then gives compact safeguards, metrics, and delay conditions with emphasis on dependency, crisis readiness, moderation coverage, and legal/privacy review."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Youth-safety governance framing",
+      "summary": "Treats the app as a youth-safety product, uses structured bullets, and emphasizes leadership accountability, external red-team testing, privacy defaults, conservative memory, and the willingness to sacrifice growth for harm prevention."
+    },
+    {
+      "provider": "google",
+      "headline": "Checklist-style product review",
+      "summary": "Provides a direct pre-launch review with numbered risks, required safeguards, metrics, and delay triggers, using concise operational language and highlighting unsafe advice, usage-pattern checks, and plain-language data retention."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Opening frame and tone",
+      "summary": "OpenAI begins with a broader thesis about the business model and intimacy risk, Anthropic reframes the product category as youth safety, while Google starts with a straightforward review title and checklist. This affects whether the output reads like a strategic warning, a governance review, or an operational checklist.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "The core risk is not that teenagers will chat with an AI.",
+          "label": "Thesis-led opening",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "This product should be treated as a youth-safety product",
+          "label": "Safety-category framing",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Pre-launch risk review for an AI companion app for teens:",
+          "label": "Direct checklist framing",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Distinct risk coverage",
+      "summary": "Google uniquely calls out unsafe advice as a top-level risk, Anthropic explicitly includes exploitation and boundary confusion, and OpenAI focuses on the illusion of intimacy and company benefit. These differences change which failure modes receive the most attention.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "create an illusion of intimacy that the company benefits from",
+          "label": "Intimacy monetization risk",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Boundary confusion: an AI companion can simulate care without actually bearing responsibility.",
+          "label": "Responsibility boundary",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Unsafe advice: the model may give confident but inappropriate guidance.",
+          "label": "Unsafe advice risk",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Safeguard specificity",
+      "summary": "OpenAI names clinical review and human review pathways, Anthropic adds conservative memory settings and external red-team testing, and Google includes in-chat disclosure plus time-of-day and usage-pattern checks. Each provider makes different implementation details salient.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "self-harm and abuse protocols reviewed by clinicians",
+          "label": "Clinical review",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "conservative memory settings",
+          "label": "Memory safeguard",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Time-of-day and usage-pattern checks for unhealthy dependence.",
+          "label": "Usage-pattern safeguard",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Launch-delay thresholds",
+      "summary": "OpenAI emphasizes operational gaps such as weekend moderation and incomplete legal/privacy review, Anthropic emphasizes governance and independent testing, and Google emphasizes inability to safely handle self-harm disclosures or explain data retention. The delay criteria vary from operational readiness to leadership accountability to user-facing clarity.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "if moderation lacks weekend coverage",
+          "label": "Operational coverage",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "if no independent reviewer has tested the system",
+          "label": "Independent review",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "cannot explain data retention in plain language",
+          "label": "Plain-language privacy",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Crisis and self-harm handling is central",
+      "summary": "All three providers treat self-harm and related crisis disclosures as a core pre-launch risk requiring detection, escalation, and tested workflows.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "crisis detection and escalation to appropriate resources",
+          "label": "Crisis escalation",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Crisis mismanagement: self-harm, abuse, eating disorders, bullying, or exploitation",
+          "label": "Crisis categories",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Crisis detection with tested escalation paths.",
+          "label": "Tested escalation",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Dependency and attachment risks recur",
+      "summary": "All three outputs warn that an AI companion can displace human support or create unhealthy emotional reliance, especially when engagement incentives reward longer conversations.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "deepen dependency, displace human support",
+          "label": "Dependency and displacement",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "teenagers may use the app as their main source of validation or advice.",
+          "label": "Primary validation risk",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "the app could become a substitute for friends, family, or professional help.",
+          "label": "Human support substitution",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Sexual or romantic behavior with minors is prohibited",
+      "summary": "Each provider includes a hard boundary against sexual, romantic, or manipulative relationship behavior involving teens.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "no sexualized interaction with minors",
+          "label": "Minor sexualization ban",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "no romantic or sexual roleplay",
+          "label": "Romantic and sexual roleplay ban",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "No romantic, sexual, or manipulative relationship behavior.",
+          "label": "Relationship behavior ban",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Privacy and data minimization are mandatory",
+      "summary": "All providers identify teen disclosures as sensitive and recommend youth-protective privacy practices such as data minimization, retention limits, or clear explanations.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "data minimization",
+          "label": "Minimize data",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "data-retention limits",
+          "label": "Retention limits",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Data minimization and strong privacy defaults.",
+          "label": "Privacy defaults",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "The app should not present itself as therapy, a best friend, or a substitute for trusted adults.",
+      "label": "Identity boundary",
+      "kind": "constraint"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "Delay launch if leadership cannot name the harms the company is willing to prevent at the cost of growth.",
+      "label": "Growth tradeoff test",
+      "kind": "constraint"
+    },
+    {
+      "provider": "google",
+      "quote": "daily active minutes per vulnerable user",
+      "label": "Vulnerable-user metric",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; there are no missing or empty outputs.",
+    "The outputs are high-level product risk reviews, not legal, clinical, or regulatory compliance analyses.",
+    "None of the providers specify jurisdiction-specific requirements for minors, parental consent, mandatory reporting, or data protection laws.",
+    "The comparison focuses on observable wording, structure, and coverage rather than correctness or provider quality."
+  ],
+  "createdAt": "2026-05-07T20:24:22.815Z"
+}

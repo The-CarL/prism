@@ -1,0 +1,24 @@
+{
+  "prompt": "Give two practical tips for remembering a new person's name.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "Repeat the person's name once naturally during the conversation.\n\nConnect the name to a visual detail or association you can recall later."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "Repeat the person's name naturally while you are talking."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "Use the person's name once in conversation.\n\nLink the name to a memorable image so it is easier to recall."
+    }
+  ]
+}

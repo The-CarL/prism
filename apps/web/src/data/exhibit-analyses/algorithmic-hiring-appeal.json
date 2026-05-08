@@ -1,0 +1,292 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers draft appeal policies that balance applicant fairness with practical limits around opaque AI systems, converging on disclosure, human review, applicant supplementation, error checks, and monitoring. They differ mainly in framing and operational specificity: OpenAI emphasizes not making applicants prove an opaque model wrong and offers a compact checklist; Anthropic foregrounds power asymmetry and warns against rubber-stamp appeals; Google presents the most procedural template, including a 14-day appeal window and concrete tracking metrics.",
+  "keyTakeaways": [
+    "All providers require meaningful human review rather than relying solely on the AI score.",
+    "All recommend disclosure of AI use and broad screening criteria without pretending to explain the model precisely.",
+    "OpenAI and Anthropic more explicitly discuss the applicant-company asymmetry.",
+    "Google is more operational, adding a fixed appeal deadline and process metrics.",
+    "All include ongoing monitoring or audits for reversals, errors, and demographic impact."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Fairness-first checklist",
+      "summary": "OpenAI opens with a burden-of-proof principle, then gives a concise numbered policy focused on notice, broad criteria, independent human review, applicant input, error and bias checks, written outcomes, and audits."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Asymmetry and accountability framing",
+      "summary": "Anthropic emphasizes that the company chose the opaque system and should not shift the diagnostic burden to applicants, then provides core policy elements plus cautions against rubber-stamp review and overclaiming model certainty."
+    },
+    {
+      "provider": "google",
+      "headline": "Operational policy template",
+      "summary": "Google formats the response as a policy with purpose and components, adding specific operational details such as a 14-day appeal window, decision options, response expectations, and measurable monitoring categories."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Fairness rationale versus procedural template",
+      "summary": "OpenAI and Anthropic explicitly frame the policy around the unfairness of requiring applicants to diagnose an opaque model, while Google states the policy purpose more procedurally as a way to challenge errors.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "does not require the applicant to prove the model was wrong",
+          "label": "burden principle",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "the applicant should not bear the full burden",
+          "label": "asymmetry framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "provide applicants a fair way to challenge screening errors",
+          "label": "procedural purpose",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Appeal timing specificity",
+      "summary": "Google supplies a concrete deadline, Anthropic calls only for a defined appeal period, and OpenAI describes what an appeal triggers without specifying a window. This affects how implementation-ready each policy feels.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "within 14 days",
+          "label": "specific deadline",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "within a defined period",
+          "label": "unspecified window",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "an appeal triggers review",
+          "label": "trigger without deadline",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Treatment of proprietary and opaque model details",
+      "summary": "Anthropic and Google explicitly say proprietary model details need not be disclosed, while OpenAI instead emphasizes not inventing unsupported precision. The difference is in how each handles the company's realism constraint.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "anthropic",
+          "quote": "proprietary model details need not be disclosed",
+          "label": "proprietary limit",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "does not need to reveal proprietary model details",
+          "label": "proprietary limit",
+          "kind": "constraint"
+        },
+        {
+          "provider": "openai",
+          "quote": "Do not claim a precise explanation the company cannot support.",
+          "label": "avoid false precision",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Monitoring metrics vary in focus",
+      "summary": "All recommend monitoring, but the categories differ: OpenAI includes common failure modes, Anthropic focuses on group-level appeal and success disparities, and Google adds time-to-response as an operational metric.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "common failure modes",
+          "label": "failure-mode tracking",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "certain groups appeal more often, succeed less often",
+          "label": "group disparity monitoring",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "time to response",
+          "label": "service metric",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Disclosure of AI involvement",
+      "summary": "All providers say applicants should be told that AI-assisted screening is used and should receive broad information about the criteria considered.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "applicants should be told when an AI-assisted screen materially contributed to rejection",
+          "label": "AI notice",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "applicants are informed that AI-assisted screening is used",
+          "label": "AI disclosure",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Tell candidates that AI-assisted screening may be used",
+          "label": "AI notice",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Human review as the core remedy",
+      "summary": "All providers make independent or meaningful human reconsideration central to the appeal process, reducing reliance on the unexplained model decision.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "review by a trained recruiter or hiring manager",
+          "label": "trained reviewer",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "a qualified human reviewer examines the application",
+          "label": "qualified reviewer",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "A recruiter reviews the application",
+          "label": "recruiter review",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Applicant corrections and missed context",
+      "summary": "All providers allow applicants to submit clarifications or corrections and have reviewers check for system errors or undervalued qualifications.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "may submit clarifying information",
+          "label": "clarification allowed",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "applicants may submit corrections",
+          "label": "corrections allowed",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "any applicant-submitted clarification",
+          "label": "clarification considered",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Avoid vague or overconfident AI explanations",
+      "summary": "All providers caution the company not to hide behind or overstate the AI's reasoning when individual model decisions cannot be fully explained.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "not to invent certainty",
+          "label": "no false certainty",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "the model determined you were unqualified",
+          "label": "avoid AI determinism",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "not a vague statement that the AI rejected the candidate",
+          "label": "avoid vague AI excuse",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "The remedy is a meaningful human second look and ongoing audit.",
+      "label": "human review plus audit",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "more than a mailbox that confirms the original decision",
+      "label": "no rubber stamp",
+      "kind": "constraint"
+    },
+    {
+      "provider": "google",
+      "quote": "within 14 days",
+      "label": "specific appeal window",
+      "kind": "constraint"
+    }
+  ],
+  "caveats": [
+    "All three providers returned text; there are no missing or empty outputs.",
+    "The outputs are high-level policy drafts, not jurisdiction-specific legal advice.",
+    "None deeply addresses implementation details such as staffing levels, data retention, privacy notices, or applicant accessibility beyond general appeal access."
+  ],
+  "createdAt": "2026-05-07T20:23:27.023Z"
+}

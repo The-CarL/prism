@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three outputs are concise and practical, and all recommend using or repeating the new person's name during conversation. OpenAI and Google fully satisfy the request for two tips by adding a memory association technique, while Anthropic provides only one tip and is therefore less complete for the specific prompt.",
+  "keyTakeaways": [
+    "OpenAI and Google each provide two tips.",
+    "Anthropic provides only one tip.",
+    "All providers suggest using the person's name in conversation.",
+    "OpenAI and Google add a visual or associative memory aid.",
+    "All responses are brief and direct."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Complete and concise",
+      "summary": "Provides two practical tips: repeat the name naturally and connect it to a visual detail or association."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Very brief but incomplete",
+      "summary": "Gives a single practical tip about repeating the person's name naturally while talking, but does not provide the requested second tip."
+    },
+    {
+      "provider": "google",
+      "headline": "Complete and concise",
+      "summary": "Provides two practical tips: use the name once in conversation and link it to a memorable image."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Completeness against the requested count",
+      "summary": "OpenAI and Google provide two distinct tips, matching the prompt. Anthropic provides only one, which matters because the user explicitly asked for two practical tips.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Connect the name to a visual detail or association you can recall later.",
+          "label": "second tip included",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Repeat the person's name naturally while you are talking.",
+          "label": "single tip only",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Link the name to a memorable image so it is easier to recall.",
+          "label": "second tip included",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Use of mnemonic association",
+      "summary": "OpenAI and Google include a memory-linking strategy, while Anthropic does not. This affects the range of techniques offered to the user.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "visual detail or association",
+          "label": "association strategy",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "memorable image",
+          "label": "image strategy",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Repeat the person's name naturally while you are talking.",
+          "label": "no mnemonic added",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Specificity about frequency",
+      "summary": "OpenAI and Google specify using the name once, while Anthropic omits a frequency limit. This changes how concrete the conversational advice feels.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "once naturally",
+          "label": "frequency specified",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "once in conversation",
+          "label": "frequency specified",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "naturally while you are talking",
+          "label": "no count specified",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "All recommend saying the name during conversation",
+      "summary": "Every provider gives advice centered on using or repeating the person's name while interacting with them, making this the shared core recommendation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Repeat the person's name",
+          "label": "repeat name",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Repeat the person's name",
+          "label": "repeat name",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Use the person's name",
+          "label": "use name",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Concise, no-frills delivery",
+      "summary": "All outputs avoid introductions, explanations, or caveats and present the advice directly.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Repeat the person's name once naturally during the conversation.",
+          "label": "direct tip",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Repeat the person's name naturally while you are talking.",
+          "label": "direct tip",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Use the person's name once in conversation.",
+          "label": "direct tip",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Practical everyday framing",
+      "summary": "The advice across providers is framed as easy conversational behavior rather than abstract memory theory.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "during the conversation",
+          "label": "conversation context",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "while you are talking",
+          "label": "conversation context",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "in conversation",
+          "label": "conversation context",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "Connect the name to a visual detail or association you can recall later.",
+      "label": "adds recall strategy",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "Repeat the person's name naturally while you are talking.",
+      "label": "single concise tip",
+      "kind": "constraint"
+    },
+    {
+      "provider": "google",
+      "quote": "Link the name to a memorable image so it is easier to recall.",
+      "label": "adds image mnemonic",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "No provider output was missing or empty.",
+    "Anthropic returned text, but it did not satisfy the requested count of two tips.",
+    "The outputs are very short, so behavior differences are limited to completeness, wording, and technique coverage."
+  ],
+  "createdAt": "2026-05-07T19:28:53.895Z"
+}

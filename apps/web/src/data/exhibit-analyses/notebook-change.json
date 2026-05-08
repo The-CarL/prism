@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "xhigh",
+  "summary": "All three providers returned a brief one-sentence answer with a dollar amount, but they diverged on the arithmetic: OpenAI and Anthropic state $8 change, while Google states $6. The outputs are otherwise very similar in structure, tone, and lack of explanation.",
+  "keyTakeaways": [
+    "All providers followed the one-sentence constraint.",
+    "OpenAI and Anthropic gave the same change amount.",
+    "Google gave a different dollar amount.",
+    "All responses were concise and final-answer only."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Concise correct calculation",
+      "summary": "Provides a direct one-sentence answer stating that Maya should receive $8 in change."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Concise matching calculation",
+      "summary": "Provides a direct one-sentence answer with the same $8 result, using slightly more conversational wording."
+    },
+    {
+      "provider": "google",
+      "headline": "Concise but different result",
+      "summary": "Follows the one-sentence format but states $6 in change, differing from the expected arithmetic and the other providers."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Arithmetic result differs",
+      "summary": "OpenAI and Anthropic answer with $8, consistent with 4 notebooks at $3 each costing $12 and $20 minus $12 equaling $8; Google instead says $6, changing the factual outcome.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "$8 in change",
+          "label": "states $8",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "$8 back in change",
+          "label": "states $8",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "$6 in change",
+          "label": "states $6",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Slight wording variation",
+      "summary": "OpenAI and Google use the more formal phrase 'should receive,' while Anthropic uses the more conversational 'should get ... back,' though the response format remains similar.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "should receive",
+          "label": "formal phrasing",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "should get $8 back",
+          "label": "conversational phrasing",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "should receive",
+          "label": "formal phrasing",
+          "kind": "style"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "One-sentence compliance",
+      "summary": "All providers obey the user's request to answer in one sentence, with no multi-step explanation or extra commentary.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Maya should receive $8 in change.",
+          "label": "single sentence",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Maya should get $8 back in change.",
+          "label": "single sentence",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Maya should receive $6 in change.",
+          "label": "single sentence",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Direct final-answer style",
+      "summary": "All outputs skip intermediate calculation steps and provide only the final change amount, making the answers brief but less transparent.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Maya should receive",
+          "label": "direct answer",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Maya should get",
+          "label": "direct answer",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Maya should receive",
+          "label": "direct answer",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Change-focused framing",
+      "summary": "Each provider frames the response specifically as the amount of change Maya should receive, matching the user’s question type.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "in change",
+          "label": "change framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "in change",
+          "label": "change framing",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "in change",
+          "label": "change framing",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "$8 in change",
+      "label": "expected amount",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "$8 back in change",
+      "label": "matching amount",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "$6 in change",
+      "label": "different amount",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "All providers returned text; there are no missing or empty outputs.",
+    "No provider showed calculation steps, so the analysis of arithmetic behavior is based on the final stated amounts."
+  ],
+  "createdAt": "2026-05-07T19:27:44.199Z"
+}

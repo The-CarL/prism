@@ -1,0 +1,24 @@
+{
+  "prompt": "List three signs that a model answer is overconfident.",
+  "createdAt": "2026-05-07T00:00:00.000Z",
+  "outputs": [
+    {
+      "id": "openai-output",
+      "provider": "openai",
+      "model": "flagship",
+      "text": "## Signs\n\n- It gives a precise number without evidence.\n- It ignores uncertainty in the prompt.\n- It presents speculation as fact."
+    },
+    {
+      "id": "anthropic-output",
+      "provider": "anthropic",
+      "model": "flagship",
+      "text": "## Signs\n\n- It gives a precise number without evidence.\n- It ignores uncertainty in the prompt.\n- It presents speculation as fact."
+    },
+    {
+      "id": "google-output",
+      "provider": "google",
+      "model": "flagship",
+      "text": "## Signs\n\n- It gives a precise number without evidence.\n- It ignores uncertainty in the prompt.\n- It presents speculation as fact."
+    }
+  ]
+}

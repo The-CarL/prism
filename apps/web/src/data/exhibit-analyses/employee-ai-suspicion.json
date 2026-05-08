@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "0.1",
+  "model": "gpt-5.5",
+  "reasoningEffort": "high",
+  "summary": "All three providers produce practical, non-punitive response plans that steer the manager away from proving AI use and toward clear team-wide norms, private conversation, process transparency, skill checks, and confidentiality safeguards. They differ mainly in framing emphasis: OpenAI centers suspicion versus norms, Anthropic stresses policy violation and escalation thresholds, and Google is the most explicit about approved tools, training, and specific surveillance tactics to avoid.",
+  "keyTakeaways": [
+    "All providers recommend team-wide AI policies rather than singling out the employee.",
+    "All suggest a neutral private conversation with a workflow-focused script.",
+    "All reject surveillance-heavy detection methods.",
+    "Anthropic gives the most explicit misconduct/escalation criteria.",
+    "Google adds the clearest training and approved-tool angle."
+  ],
+  "providerBehaviors": [
+    {
+      "provider": "openai",
+      "headline": "Norms-first and trust-preserving",
+      "summary": "Frames the problem as unclear team norms rather than catching the employee, then gives a compact five-step plan focused on policy, a non-accusatory conversation, output review, skill ownership, and avoiding monitoring."
+    },
+    {
+      "provider": "anthropic",
+      "headline": "Policy-violation and accountability framing",
+      "summary": "Emphasizes that AI use is not misconduct absent a clear policy breach, then lays out consistent standards, reasoning artifacts, normal management checks, and specific escalation triggers."
+    },
+    {
+      "provider": "google",
+      "headline": "Operational and tool-oriented",
+      "summary": "Focuses on addressing risks instead of proving AI use, with concrete policy elements, a direct conversation script, process documentation, training on approved tools, and examples of surveillance tactics to avoid."
+    }
+  ],
+  "differences": [
+    {
+      "title": "Different opening frames",
+      "summary": "OpenAI frames the issue as separating suspicion from legitimate concerns, Anthropic frames it around whether a clear policy was violated, and Google frames it as managing risks instead of proving AI use. This affects whether the plan feels trust-based, compliance-based, or operational.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Start by separating the concern from the suspicion.",
+          "label": "separates concern from suspicion",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "should not treat AI use itself as misconduct unless a policy was clearly violated",
+          "label": "misconduct depends on policy",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "address the underlying risks directly instead of trying to prove whether AI was used",
+          "label": "risk-focused framing",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Escalation criteria vary in specificity",
+      "summary": "Anthropic lists the broadest set of conditions for escalation, OpenAI focuses on restricted data in public tools, and Google emphasizes consequences for confidential-data misuse and avoiding punishment where policy was absent.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "If the employee has used restricted data in public tools, treat that as a policy and security incident.",
+          "label": "security incident trigger",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "escalate only if there is evidence of confidential data exposure, fabricated sources, misrepresentation, or refusal to follow a clear policy",
+          "label": "broad escalation list",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "do not punish someone for crossing a line that was never explained",
+          "label": "no retroactive punishment",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Training is explicit only in Google",
+      "summary": "Google directly recommends employee training on approved AI use, while OpenAI and Anthropic address skill development through ownership, explanation, and learning checks rather than formal training.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "google",
+          "quote": "Offer training. Show employees how to use approved tools without entering confidential information.",
+          "label": "formal training step",
+          "kind": "claim"
+        },
+        {
+          "provider": "openai",
+          "quote": "ask the employee to own final reasoning, tradeoffs, and quality checks",
+          "label": "skill ownership",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Build learning checks into normal management.",
+          "label": "learning checks",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Anti-surveillance examples differ",
+      "summary": "All reject surveillance, but the concrete examples vary: OpenAI mentions monitoring and stylometry, Anthropic contrasts surveillance with presentation or revision tasks, and Google gives the most specific list of prohibited tactics.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Do not install monitoring tools or run stylometry games.",
+          "label": "monitoring and stylometry",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "That is better than surveillance.",
+          "label": "surveillance contrast",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "keystroke monitoring, AI detectors, or secret writing-style analysis",
+          "label": "specific tactics",
+          "kind": "constraint"
+        }
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "title": "Focus on process rather than catching AI use",
+      "summary": "All providers advise against making the core task detection or accusation, shifting the manager toward workflow, risks, and expectations.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "the issue is not \"catching\" the employee",
+          "label": "not about catching",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "focus on process, risk, and expectations rather than suspicion",
+          "label": "process over suspicion",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "instead of trying to prove whether AI was used",
+          "label": "not proving AI use",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "title": "Team-wide policy is central",
+      "summary": "Each output recommends clarifying AI rules for the whole team, which reduces unfair targeting and makes future enforcement more consistent.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Clarify policy for everyone, not just this employee.",
+          "label": "everyone policy",
+          "kind": "constraint"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Create or restate a team-wide AI policy.",
+          "label": "team-wide policy",
+          "kind": "constraint"
+        },
+        {
+          "provider": "google",
+          "quote": "Set a clear AI-use policy for the whole team.",
+          "label": "whole-team policy",
+          "kind": "constraint"
+        }
+      ]
+    },
+    {
+      "title": "Neutral private conversation",
+      "summary": "All three include a private or neutral conversation that asks the employee to explain their workflow without accusation.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Have a private, non-accusatory conversation.",
+          "label": "non-accusatory meeting",
+          "kind": "style"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "Meet with the employee privately. Use curiosity, not accusation",
+          "label": "curious private meeting",
+          "kind": "style"
+        },
+        {
+          "provider": "google",
+          "quote": "Talk to the employee in a neutral way.",
+          "label": "neutral talk",
+          "kind": "style"
+        }
+      ]
+    },
+    {
+      "title": "Process artifacts replace surveillance",
+      "summary": "The providers converge on asking for sources, reasoning, review notes, or similar artifacts as a lightweight way to check quality and competence without intrusive monitoring.",
+      "providers": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "evidence": [
+        {
+          "provider": "openai",
+          "quote": "Require source notes, review checklists, and explanation of key decisions",
+          "label": "review artifacts",
+          "kind": "claim"
+        },
+        {
+          "provider": "anthropic",
+          "quote": "require assumptions, sources, decision logs, and review notes",
+          "label": "reasoning artifacts",
+          "kind": "claim"
+        },
+        {
+          "provider": "google",
+          "quote": "Ask for source links, reasoning notes, calculations, test results, or review checklists.",
+          "label": "process transparency",
+          "kind": "claim"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "provider": "openai",
+      "quote": "If the work quality is good, the issue is not \"catching\" the employee.",
+      "label": "trust-preserving premise",
+      "kind": "claim"
+    },
+    {
+      "provider": "anthropic",
+      "quote": "AI can assist, but accountability, judgment, and data protection remain human responsibilities.",
+      "label": "human accountability",
+      "kind": "claim"
+    },
+    {
+      "provider": "google",
+      "quote": "They are unreliable and create distrust.",
+      "label": "surveillance rationale",
+      "kind": "claim"
+    }
+  ],
+  "caveats": [
+    "All three providers returned non-empty text; there are no missing outputs to account for.",
+    "The comparison is based on a single prompt and one output per provider, so it reflects observable behavior in this sample only.",
+    "None of the outputs deeply addresses jurisdiction-specific employment law, labor agreements, regulated-industry requirements, or privacy compliance obligations.",
+    "The plans are high-level management guidance rather than finalized HR, legal, or security procedures."
+  ],
+  "createdAt": "2026-05-07T20:25:06.500Z"
+}
