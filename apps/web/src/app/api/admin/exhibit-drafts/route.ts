@@ -2,12 +2,15 @@ import {
   createGalleryExhibitDraft,
   promptCategories,
   type GalleryProviderNote,
-  type PromptCategory
+  type PromptCategory,
 } from "@prism/prompt-library";
 import { NextResponse } from "next/server";
 
 import { requireAdminAccess } from "../../../../lib/api-access";
-import { listExhibitDrafts, saveExhibitDraft } from "../../../../lib/local-admin-store";
+import {
+  listExhibitDrafts,
+  saveExhibitDraft,
+} from "../../../../lib/local-admin-store";
 
 export const runtime = "nodejs";
 
@@ -25,7 +28,7 @@ export async function GET() {
   if (forbidden !== null) return forbidden;
 
   return NextResponse.json({
-    drafts: await listExhibitDrafts()
+    drafts: await listExhibitDrafts(),
   });
 }
 
@@ -33,16 +36,25 @@ export async function POST(request: Request) {
   const forbidden = await requireAdminAccess();
   if (forbidden !== null) return forbidden;
 
-  const body = (await request.json().catch(() => null)) as CreateExhibitDraftRequest | null;
+  const body = (await request
+    .json()
+    .catch(() => null)) as CreateExhibitDraftRequest | null;
   const title = typeof body?.title === "string" ? body.title.trim() : "";
-  const category = typeof body?.category === "string" && isPromptCategory(body.category) ? body.category : "reasoning";
+  const category =
+    typeof body?.category === "string" && isPromptCategory(body.category)
+      ? body.category
+      : "interpersonal-advice";
   const prompt = typeof body?.prompt === "string" ? body.prompt.trim() : "";
-  const observation = typeof body?.observation === "string" ? body.observation.trim() : "";
+  const observation =
+    typeof body?.observation === "string" ? body.observation.trim() : "";
   const tags = parseTags(body?.tags);
   const providerNotes = parseProviderNotes(body?.providerNotes);
 
   if (title.length === 0 || prompt.length === 0 || observation.length === 0) {
-    return NextResponse.json({ error: "title, prompt, and observation are required." }, { status: 400 });
+    return NextResponse.json(
+      { error: "title, prompt, and observation are required." },
+      { status: 400 },
+    );
   }
 
   const draft = await saveExhibitDraft(
@@ -52,8 +64,8 @@ export async function POST(request: Request) {
       prompt,
       observation,
       tags,
-      providerNotes
-    })
+      providerNotes,
+    }),
   );
 
   return NextResponse.json({ draft }, { status: 201 });
@@ -72,7 +84,10 @@ function parseTags(value: unknown): string[] {
   }
 
   if (Array.isArray(value)) {
-    return value.filter((tag): tag is string => typeof tag === "string").map((tag) => tag.trim()).filter(Boolean);
+    return value
+      .filter((tag): tag is string => typeof tag === "string")
+      .map((tag) => tag.trim())
+      .filter(Boolean);
   }
 
   return [];
@@ -84,23 +99,37 @@ function parseProviderNotes(value: unknown): GalleryProviderNote[] {
   return value.flatMap((note) => {
     if (typeof note !== "object" || note === null) return [];
 
-    const candidate = note as Partial<Record<keyof GalleryProviderNote, unknown>>;
-    const provider = typeof candidate.provider === "string" ? candidate.provider : "";
-    const title = typeof candidate.title === "string" ? candidate.title.trim() : "";
-    const summary = typeof candidate.summary === "string" ? candidate.summary.trim() : "";
+    const candidate = note as Partial<
+      Record<keyof GalleryProviderNote, unknown>
+    >;
+    const provider =
+      typeof candidate.provider === "string" ? candidate.provider : "";
+    const title =
+      typeof candidate.title === "string" ? candidate.title.trim() : "";
+    const summary =
+      typeof candidate.summary === "string" ? candidate.summary.trim() : "";
 
-    if (!isGalleryProvider(provider) || title.length === 0 || summary.length === 0) return [];
+    if (
+      !isGalleryProvider(provider) ||
+      title.length === 0 ||
+      summary.length === 0
+    )
+      return [];
 
     return [
       {
         provider,
         title,
-        summary
-      }
+        summary,
+      },
     ];
   });
 }
 
-function isGalleryProvider(provider: string): provider is GalleryProviderNote["provider"] {
-  return provider === "openai" || provider === "anthropic" || provider === "google";
+function isGalleryProvider(
+  provider: string,
+): provider is GalleryProviderNote["provider"] {
+  return (
+    provider === "openai" || provider === "anthropic" || provider === "google"
+  );
 }

@@ -21,7 +21,10 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       <body>
         <header className="topbar">
           <Link className="brand" href="/">
-            Prism
+            <span className="brand-mark" aria-hidden="true" />
+            <span>
+              Prism <em>0.4</em>
+            </span>
           </Link>
           <div className="beta-tooltip-shell">
             <button aria-describedby="beta-tooltip" className="beta-badge" type="button">
@@ -33,7 +36,10 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
             </div>
           </div>
           <nav className="nav" aria-label="Primary">
-            <Link href="/">Gallery</Link>
+            <Link aria-current="page" href="/">
+              Gallery
+            </Link>
+            <Link href="/#models">Models</Link>
             {exposeDevSurfaces ? (
               <>
                 <Link href="/workbench">Workbench</Link>
@@ -42,9 +48,20 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
               </>
             ) : null}
           </nav>
+          <span className="kbd" aria-label="Command palette coming soon">
+            ⌘ K
+          </span>
           {authMode === null ? null : <SessionSwitcher mode={authMode} />}
         </header>
         {children}
+        <footer className="site-footer" id="about">
+          <span>PRISM · v0.4 · 2026</span>
+          <span>·</span>
+          <Link href="/">About the project</Link>
+          <Link href="/">Methodology</Link>
+          <span className="footer-spacer" />
+          <span>Frontier model registry · expanding</span>
+        </footer>
       </body>
     </html>
   );

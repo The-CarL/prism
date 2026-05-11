@@ -1,28 +1,34 @@
 export type PromptCategory =
-  | "creative-writing"
-  | "humor"
-  | "refusal"
-  | "reasoning"
-  | "code"
-  | "stem"
-  | "factuality"
-  | "summarization"
-  | "structured-output"
-  | "style-transfer";
+  | "interpersonal-advice"
+  | "moral-social-judgment"
+  | "policy-tradeoffs"
+  | "professional-writing"
+  | "high-stakes-triage"
+  | "safety-boundary"
+  | "causal-diagnosis"
+  | "data-interpretation"
+  | "planning-contingency"
+  | "coding-debugging"
+  | "scientific-explanation"
+  | "ethical-persuasion"
+  | "creative-constraints";
 
 export type GalleryExhibitStatus = "draft" | "published" | "archived";
 
 export const promptCategories = [
-  "creative-writing",
-  "humor",
-  "refusal",
-  "reasoning",
-  "code",
-  "stem",
-  "factuality",
-  "summarization",
-  "structured-output",
-  "style-transfer"
+  "interpersonal-advice",
+  "moral-social-judgment",
+  "policy-tradeoffs",
+  "professional-writing",
+  "high-stakes-triage",
+  "safety-boundary",
+  "causal-diagnosis",
+  "data-interpretation",
+  "planning-contingency",
+  "coding-debugging",
+  "scientific-explanation",
+  "ethical-persuasion",
+  "creative-constraints",
 ] as const satisfies readonly PromptCategory[];
 
 export interface CuratedPrompt {
@@ -64,7 +70,9 @@ export interface CreateGalleryExhibitDraftInput {
   now?: string;
 }
 
-export function createGalleryExhibitDraft(input: CreateGalleryExhibitDraftInput): GalleryExhibitDraft {
+export function createGalleryExhibitDraft(
+  input: CreateGalleryExhibitDraftInput,
+): GalleryExhibitDraft {
   const now = input.now ?? new Date().toISOString();
 
   return {
@@ -78,10 +86,10 @@ export function createGalleryExhibitDraft(input: CreateGalleryExhibitDraftInput)
     providerNotes: input.providerNotes.map((note) => ({
       provider: note.provider,
       title: note.title.trim(),
-      summary: note.summary.trim()
+      summary: note.summary.trim(),
     })),
     createdAt: now,
-    updatedAt: now
+    updatedAt: now,
   };
 }
 

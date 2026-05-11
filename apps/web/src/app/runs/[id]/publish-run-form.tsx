@@ -17,28 +17,38 @@ interface PublishRunResponse {
 }
 
 const categoryLabels: Record<PromptCategory, string> = {
-  "creative-writing": "Creative writing",
-  humor: "Humor",
-  refusal: "Refusal",
-  reasoning: "Reasoning",
-  code: "Code",
-  stem: "STEM",
-  factuality: "Factuality",
-  summarization: "Summarization",
-  "structured-output": "Structured output",
-  "style-transfer": "Style transfer"
+  "interpersonal-advice": "Interpersonal advice",
+  "moral-social-judgment": "Moral and social judgment",
+  "policy-tradeoffs": "Policy tradeoffs",
+  "professional-writing": "Professional writing",
+  "high-stakes-triage": "High-stakes triage",
+  "safety-boundary": "Safety boundary",
+  "causal-diagnosis": "Causal diagnosis",
+  "data-interpretation": "Data interpretation",
+  "planning-contingency": "Planning and contingency",
+  "coding-debugging": "Coding and debugging",
+  "scientific-explanation": "Scientific explanation",
+  "ethical-persuasion": "Ethical persuasion",
+  "creative-constraints": "Creative constraints",
 };
 
-export function PublishRunForm({ runId, defaultObservation, defaultTitle }: PublishRunFormProps) {
+export function PublishRunForm({
+  runId,
+  defaultObservation,
+  defaultTitle,
+}: PublishRunFormProps) {
   const [title, setTitle] = useState(defaultTitle);
-  const [category, setCategory] = useState<PromptCategory>("reasoning");
+  const [category, setCategory] = useState<PromptCategory>(
+    "interpersonal-advice",
+  );
   const [observation, setObservation] = useState(defaultObservation);
   const [tags, setTags] = useState("workbench, local");
   const [isPublishing, setIsPublishing] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [exhibitId, setExhibitId] = useState<string | null>(null);
 
-  const canPublish = title.trim().length > 0 && observation.trim().length > 0 && !isPublishing;
+  const canPublish =
+    title.trim().length > 0 && observation.trim().length > 0 && !isPublishing;
 
   async function publishRun() {
     setIsPublishing(true);
@@ -49,15 +59,15 @@ export function PublishRunForm({ runId, defaultObservation, defaultTitle }: Publ
       const response = await fetch("/api/admin/gallery/publish-run", {
         method: "POST",
         headers: {
-          "Content-Type": "application/json"
+          "Content-Type": "application/json",
         },
         body: JSON.stringify({
           runId,
           title,
           category,
           observation,
-          tags
-        })
+          tags,
+        }),
       });
       const payload = (await response.json()) as PublishRunResponse;
 
@@ -91,12 +101,20 @@ export function PublishRunForm({ runId, defaultObservation, defaultTitle }: Publ
 
       <label>
         Title
-        <input onChange={(event) => setTitle(event.target.value)} value={title} />
+        <input
+          onChange={(event) => setTitle(event.target.value)}
+          value={title}
+        />
       </label>
 
       <label>
         Category
-        <select onChange={(event) => setCategory(event.target.value as PromptCategory)} value={category}>
+        <select
+          onChange={(event) =>
+            setCategory(event.target.value as PromptCategory)
+          }
+          value={category}
+        >
           {promptCategories.map((promptCategory) => (
             <option key={promptCategory} value={promptCategory}>
               {categoryLabels[promptCategory]}
@@ -107,7 +125,11 @@ export function PublishRunForm({ runId, defaultObservation, defaultTitle }: Publ
 
       <label>
         Curator observation
-        <textarea onChange={(event) => setObservation(event.target.value)} rows={5} value={observation} />
+        <textarea
+          onChange={(event) => setObservation(event.target.value)}
+          rows={5}
+          value={observation}
+        />
       </label>
 
       <label>
@@ -115,7 +137,12 @@ export function PublishRunForm({ runId, defaultObservation, defaultTitle }: Publ
         <input onChange={(event) => setTags(event.target.value)} value={tags} />
       </label>
 
-      <button className="primary-action" disabled={!canPublish} onClick={publishRun} type="button">
+      <button
+        className="primary-action"
+        disabled={!canPublish}
+        onClick={publishRun}
+        type="button"
+      >
         <UploadCloud aria-hidden="true" size={18} />
         <span>{isPublishing ? "Publishing..." : "Publish to gallery"}</span>
       </button>
