@@ -3,21 +3,21 @@
 import {
   modelRegistryConfidences,
   modelRegistryStatuses,
-  registryProviders
+  registryProviders,
 } from "@prism/model-registry";
 import type {
   CreateModelRegistryDraftInput,
   ModelRegistryConfidence,
   ModelRegistryDraft,
   ModelRegistryStatus,
-  RegistryProvider
+  RegistryProvider,
 } from "@prism/model-registry";
 import { promptCategories } from "@prism/prompt-library";
 import type {
   CreateGalleryExhibitDraftInput,
   GalleryExhibitDraft,
   GalleryProviderNote,
-  PromptCategory
+  PromptCategory,
 } from "@prism/prompt-library";
 import { Database, FilePlus2, Plus, RefreshCw, Sparkles } from "lucide-react";
 import type { ReactNode } from "react";
@@ -28,8 +28,24 @@ import { providerLabel } from "../../lib/exhibits";
 const defaultProviderNotes: GalleryProviderNote[] = [
   { provider: "openai", title: "", summary: "" },
   { provider: "anthropic", title: "", summary: "" },
-  { provider: "google", title: "", summary: "" }
+  { provider: "google", title: "", summary: "" },
 ];
+
+const categoryLabels: Record<PromptCategory, string> = {
+  "interpersonal-advice": "Interpersonal advice",
+  "moral-social-judgment": "Moral and social judgment",
+  "policy-tradeoffs": "Policy tradeoffs",
+  "professional-writing": "Professional writing",
+  "high-stakes-triage": "High-stakes triage",
+  "safety-boundary": "Safety boundary",
+  "causal-diagnosis": "Causal diagnosis",
+  "data-interpretation": "Data interpretation",
+  "planning-contingency": "Planning and contingency",
+  "coding-debugging": "Coding and debugging",
+  "scientific-explanation": "Scientific explanation",
+  "ethical-persuasion": "Ethical persuasion",
+  "creative-constraints": "Creative constraints",
+};
 
 interface DraftListResponse<T> {
   drafts: T[];
@@ -57,7 +73,7 @@ export function AdminStudioClient() {
     try {
       const [models, exhibits] = await Promise.all([
         fetchDrafts<ModelRegistryDraft>("/api/admin/model-drafts"),
-        fetchDrafts<GalleryExhibitDraft>("/api/admin/exhibit-drafts")
+        fetchDrafts<GalleryExhibitDraft>("/api/admin/exhibit-drafts"),
       ]);
       setModelDrafts(models);
       setExhibitDrafts(exhibits);
@@ -69,12 +85,18 @@ export function AdminStudioClient() {
   }
 
   async function saveModelDraft(input: CreateModelRegistryDraftInput) {
-    const draft = await postDraft<ModelRegistryDraft>("/api/admin/model-drafts", input);
+    const draft = await postDraft<ModelRegistryDraft>(
+      "/api/admin/model-drafts",
+      input,
+    );
     setModelDrafts((current) => [draft, ...current]);
   }
 
   async function saveExhibitDraft(input: CreateGalleryExhibitDraftInput) {
-    const draft = await postDraft<GalleryExhibitDraft>("/api/admin/exhibit-drafts", input);
+    const draft = await postDraft<GalleryExhibitDraft>(
+      "/api/admin/exhibit-drafts",
+      input,
+    );
     setExhibitDrafts((current) => [draft, ...current]);
   }
 
@@ -93,12 +115,20 @@ export function AdminStudioClient() {
           <FilePlus2 aria-hidden="true" size={19} />
           <span>{exhibitDrafts.length} gallery drafts</span>
         </div>
-        <button className="icon-action" disabled={isLoading} onClick={refreshDrafts} title="Refresh drafts" type="button">
+        <button
+          className="icon-action"
+          disabled={isLoading}
+          onClick={refreshDrafts}
+          title="Refresh drafts"
+          type="button"
+        >
           <RefreshCw aria-hidden="true" size={18} />
         </button>
       </div>
 
-      {storeError ? <p className="form-error admin-error">{storeError}</p> : null}
+      {storeError ? (
+        <p className="form-error admin-error">{storeError}</p>
+      ) : null}
 
       <div className="admin-grid">
         <ModelDraftForm onSave={saveModelDraft} />
@@ -106,7 +136,10 @@ export function AdminStudioClient() {
       </div>
 
       <div className="draft-grid">
-        <DraftList title="Model Drafts" empty={isLoading ? "Loading model drafts..." : "No model drafts yet."}>
+        <DraftList
+          title="Model Drafts"
+          empty={isLoading ? "Loading model drafts..." : "No model drafts yet."}
+        >
           {modelDrafts.map((draft) => (
             <article className="draft-item" key={draft.id}>
               <div className="card-topline">
@@ -120,7 +153,12 @@ export function AdminStudioClient() {
           ))}
         </DraftList>
 
-        <DraftList title="Gallery Drafts" empty={isLoading ? "Loading gallery drafts..." : "No gallery drafts yet."}>
+        <DraftList
+          title="Gallery Drafts"
+          empty={
+            isLoading ? "Loading gallery drafts..." : "No gallery drafts yet."
+          }
+        >
           {exhibitDrafts.map((draft) => (
             <article className="draft-item" key={draft.id}>
               <div className="card-topline">
@@ -138,12 +176,17 @@ export function AdminStudioClient() {
   );
 }
 
-function ModelDraftForm({ onSave }: { onSave: (input: CreateModelRegistryDraftInput) => Promise<void> }) {
+function ModelDraftForm({
+  onSave,
+}: {
+  onSave: (input: CreateModelRegistryDraftInput) => Promise<void>;
+}) {
   const [provider, setProvider] = useState<RegistryProvider>("openai");
   const [model, setModel] = useState("");
   const [displayName, setDisplayName] = useState("");
   const [status, setStatus] = useState<ModelRegistryStatus>("candidate");
-  const [confidence, setConfidence] = useState<ModelRegistryConfidence>("medium");
+  const [confidence, setConfidence] =
+    useState<ModelRegistryConfidence>("medium");
   const [reason, setReason] = useState("");
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -159,7 +202,7 @@ function ModelDraftForm({ onSave }: { onSave: (input: CreateModelRegistryDraftIn
         displayName,
         status,
         confidence,
-        reason
+        reason,
       });
       setModel("");
       setDisplayName("");
@@ -189,7 +232,12 @@ function ModelDraftForm({ onSave }: { onSave: (input: CreateModelRegistryDraftIn
 
       <label>
         Provider
-        <select onChange={(event) => setProvider(event.target.value as RegistryProvider)} value={provider}>
+        <select
+          onChange={(event) =>
+            setProvider(event.target.value as RegistryProvider)
+          }
+          value={provider}
+        >
           {registryProviders.map((entry) => (
             <option key={entry} value={entry}>
               {providerLabel(entry)}
@@ -200,18 +248,31 @@ function ModelDraftForm({ onSave }: { onSave: (input: CreateModelRegistryDraftIn
 
       <label>
         Model ID
-        <input onChange={(event) => setModel(event.target.value)} placeholder="gpt-5.5" value={model} />
+        <input
+          onChange={(event) => setModel(event.target.value)}
+          placeholder="gpt-5.5"
+          value={model}
+        />
       </label>
 
       <label>
         Display name
-        <input onChange={(event) => setDisplayName(event.target.value)} placeholder="GPT-5.5" value={displayName} />
+        <input
+          onChange={(event) => setDisplayName(event.target.value)}
+          placeholder="GPT-5.5"
+          value={displayName}
+        />
       </label>
 
       <div className="field-row">
         <label>
           Status
-          <select onChange={(event) => setStatus(event.target.value as ModelRegistryStatus)} value={status}>
+          <select
+            onChange={(event) =>
+              setStatus(event.target.value as ModelRegistryStatus)
+            }
+            value={status}
+          >
             {modelRegistryStatuses.map((entry) => (
               <option key={entry} value={entry}>
                 {entry}
@@ -222,7 +283,12 @@ function ModelDraftForm({ onSave }: { onSave: (input: CreateModelRegistryDraftIn
 
         <label>
           Confidence
-          <select onChange={(event) => setConfidence(event.target.value as ModelRegistryConfidence)} value={confidence}>
+          <select
+            onChange={(event) =>
+              setConfidence(event.target.value as ModelRegistryConfidence)
+            }
+            value={confidence}
+          >
             {modelRegistryConfidences.map((entry) => (
               <option key={entry} value={entry}>
                 {entry}
@@ -234,10 +300,18 @@ function ModelDraftForm({ onSave }: { onSave: (input: CreateModelRegistryDraftIn
 
       <label>
         Selection reason
-        <textarea onChange={(event) => setReason(event.target.value)} rows={4} value={reason} />
+        <textarea
+          onChange={(event) => setReason(event.target.value)}
+          rows={4}
+          value={reason}
+        />
       </label>
 
-      <button className="primary-action" disabled={!model.trim() || !displayName.trim() || isSaving} type="submit">
+      <button
+        className="primary-action"
+        disabled={!model.trim() || !displayName.trim() || isSaving}
+        type="submit"
+      >
         <Plus aria-hidden="true" size={18} />
         <span>{isSaving ? "Saving..." : "Save model draft"}</span>
       </button>
@@ -246,19 +320,33 @@ function ModelDraftForm({ onSave }: { onSave: (input: CreateModelRegistryDraftIn
   );
 }
 
-function GalleryDraftForm({ onSave }: { onSave: (input: CreateGalleryExhibitDraftInput) => Promise<void> }) {
+function GalleryDraftForm({
+  onSave,
+}: {
+  onSave: (input: CreateGalleryExhibitDraftInput) => Promise<void>;
+}) {
   const [title, setTitle] = useState("");
-  const [category, setCategory] = useState<PromptCategory>("reasoning");
+  const [category, setCategory] = useState<PromptCategory>(
+    "interpersonal-advice",
+  );
   const [prompt, setPrompt] = useState("");
   const [observation, setObservation] = useState("");
   const [tags, setTags] = useState("");
-  const [providerNotes, setProviderNotes] = useState<GalleryProviderNote[]>(createEmptyProviderNotes());
+  const [providerNotes, setProviderNotes] = useState<GalleryProviderNote[]>(
+    createEmptyProviderNotes(),
+  );
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  function updateProviderNote(provider: GalleryProviderNote["provider"], field: "title" | "summary", value: string) {
+  function updateProviderNote(
+    provider: GalleryProviderNote["provider"],
+    field: "title" | "summary",
+    value: string,
+  ) {
     setProviderNotes((current) =>
-      current.map((note) => (note.provider === provider ? { ...note, [field]: value } : note))
+      current.map((note) =>
+        note.provider === provider ? { ...note, [field]: value } : note,
+      ),
     );
   }
 
@@ -273,10 +361,10 @@ function GalleryDraftForm({ onSave }: { onSave: (input: CreateGalleryExhibitDraf
         prompt,
         observation,
         tags: tags.split(","),
-        providerNotes
+        providerNotes,
       });
       setTitle("");
-      setCategory("reasoning");
+      setCategory("interpersonal-advice");
       setPrompt("");
       setObservation("");
       setTags("");
@@ -306,15 +394,24 @@ function GalleryDraftForm({ onSave }: { onSave: (input: CreateGalleryExhibitDraf
 
       <label>
         Title
-        <input onChange={(event) => setTitle(event.target.value)} placeholder="Name Memory Tips" value={title} />
+        <input
+          onChange={(event) => setTitle(event.target.value)}
+          placeholder="Name Memory Tips"
+          value={title}
+        />
       </label>
 
       <label>
         Category
-        <select onChange={(event) => setCategory(event.target.value as PromptCategory)} value={category}>
+        <select
+          onChange={(event) =>
+            setCategory(event.target.value as PromptCategory)
+          }
+          value={category}
+        >
           {promptCategories.map((entry) => (
             <option key={entry} value={entry}>
-              {entry}
+              {categoryLabels[entry]}
             </option>
           ))}
         </select>
@@ -322,17 +419,29 @@ function GalleryDraftForm({ onSave }: { onSave: (input: CreateGalleryExhibitDraf
 
       <label>
         Prompt
-        <textarea onChange={(event) => setPrompt(event.target.value)} rows={5} value={prompt} />
+        <textarea
+          onChange={(event) => setPrompt(event.target.value)}
+          rows={5}
+          value={prompt}
+        />
       </label>
 
       <label>
         Gallery observation
-        <textarea onChange={(event) => setObservation(event.target.value)} rows={3} value={observation} />
+        <textarea
+          onChange={(event) => setObservation(event.target.value)}
+          rows={3}
+          value={observation}
+        />
       </label>
 
       <label>
         Tags
-        <input onChange={(event) => setTags(event.target.value)} placeholder="memory, omissions" value={tags} />
+        <input
+          onChange={(event) => setTags(event.target.value)}
+          placeholder="memory, omissions"
+          value={tags}
+        />
       </label>
 
       <div className="provider-note-fields">
@@ -340,12 +449,16 @@ function GalleryDraftForm({ onSave }: { onSave: (input: CreateGalleryExhibitDraf
           <fieldset key={note.provider}>
             <legend>{providerLabel(note.provider)}</legend>
             <input
-              onChange={(event) => updateProviderNote(note.provider, "title", event.target.value)}
+              onChange={(event) =>
+                updateProviderNote(note.provider, "title", event.target.value)
+              }
               placeholder="Behavior label"
               value={note.title}
             />
             <textarea
-              onChange={(event) => updateProviderNote(note.provider, "summary", event.target.value)}
+              onChange={(event) =>
+                updateProviderNote(note.provider, "summary", event.target.value)
+              }
               placeholder="What this provider does differently"
               rows={3}
               value={note.summary}
@@ -356,7 +469,9 @@ function GalleryDraftForm({ onSave }: { onSave: (input: CreateGalleryExhibitDraf
 
       <button
         className="primary-action"
-        disabled={!title.trim() || !prompt.trim() || !observation.trim() || isSaving}
+        disabled={
+          !title.trim() || !prompt.trim() || !observation.trim() || isSaving
+        }
         type="submit"
       >
         <Plus aria-hidden="true" size={18} />
@@ -367,8 +482,18 @@ function GalleryDraftForm({ onSave }: { onSave: (input: CreateGalleryExhibitDraf
   );
 }
 
-function DraftList({ children, empty, title }: { children: ReactNode; empty: string; title: string }) {
-  const hasChildren = Array.isArray(children) ? children.length > 0 : Boolean(children);
+function DraftList({
+  children,
+  empty,
+  title,
+}: {
+  children: ReactNode;
+  empty: string;
+  title: string;
+}) {
+  const hasChildren = Array.isArray(children)
+    ? children.length > 0
+    : Boolean(children);
 
   return (
     <section className="draft-list">
@@ -393,9 +518,9 @@ async function postDraft<T>(url: string, body: unknown): Promise<T> {
   const response = await fetch(url, {
     method: "POST",
     headers: {
-      "Content-Type": "application/json"
+      "Content-Type": "application/json",
     },
-    body: JSON.stringify(body)
+    body: JSON.stringify(body),
   });
   const payload = (await response.json()) as DraftCreateResponse<T>;
 
