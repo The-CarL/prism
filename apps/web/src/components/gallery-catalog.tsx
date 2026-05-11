@@ -39,8 +39,8 @@ export function GalleryCatalog({ exhibits }: GalleryCatalogProps) {
     <>
       <div className="section-heading">
         <div>
-          <p className="eyebrow">Curated beta exhibits</p>
-          <h2 id="gallery-heading">Model differences in progress</h2>
+          <p className="eyebrow">Exhibits</p>
+          <h2 id="gallery-heading">Curated model differences</h2>
         </div>
         <div className="category-strip filter-strip" aria-label="Filter exhibits by category">
           {categories.map(({ category, count }) => (
@@ -59,18 +59,23 @@ export function GalleryCatalog({ exhibits }: GalleryCatalogProps) {
       </div>
 
       <div className="catalog-count" aria-live="polite">
-        Showing {filteredExhibits.length} of {exhibits.length}
+        {filteredExhibits.length} {filteredExhibits.length === 1 ? "exhibit" : "exhibits"} · across the model registry
       </div>
 
       <div className="exhibit-grid">
-        {filteredExhibits.map((exhibit) => {
+        {filteredExhibits.map((exhibit, index) => {
           const differences = dominantDifferences(exhibit);
+          const category = normalizeCategory(exhibit.category);
 
           return (
-            <article className="exhibit-card" key={exhibit.id}>
+            <article className={`exhibit-card category-${slugifyCategory(category)}`} key={exhibit.id}>
               <div className="card-topline">
-                <span>{normalizeCategory(exhibit.category)}</span>
-                <span>OpenAI / Anthropic / Google</span>
+                <span className="card-category">
+                  <span className="category-dot" aria-hidden="true" />
+                  {category}
+                </span>
+                <span>EX-{String(index + 1).padStart(3, "0")}</span>
+                <span className="analysis-status">analysis ready</span>
               </div>
               <h3>{exhibit.title}</h3>
               <p>{exhibit.observation}</p>
@@ -92,10 +97,18 @@ export function GalleryCatalog({ exhibits }: GalleryCatalogProps) {
                   </span>
                 ))}
               </div>
-              <Link className="card-link" href={`/exhibits/${exhibit.id}`}>
-                <span>Open beta exhibit</span>
-                <ArrowRight aria-hidden="true" size={17} />
-              </Link>
+              <div className="exhibit-foot">
+                <div className="model-dot-row" aria-label="Compared providers">
+                  <span className="provider-mark provider-anthropic" aria-label="Anthropic" />
+                  <span className="provider-mark provider-openai" aria-label="OpenAI" />
+                  <span className="provider-mark provider-google" aria-label="Google" />
+                </div>
+                <span className="first-party-label">first-party</span>
+                <Link className="card-link" href={`/exhibits/${exhibit.id}`}>
+                  <span>Open exhibit</span>
+                  <ArrowRight aria-hidden="true" size={17} />
+                </Link>
+              </div>
             </article>
           );
         })}
@@ -108,7 +121,17 @@ function normalizeCategory(category: string): string {
   return category
     .trim()
     .toLowerCase()
-    .replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
+    .replace(/\b[a-z]/g, (letter) => letter.toUpperCase())
+    .replace(/\bAi\b/g, "AI");
+}
+
+function slugifyCategory(category: string): string {
+  const normalized = category.trim().toLowerCase();
+  for (const candidate of ["reasoning", "morality", "safety", "ethics", "creative", "code", "civic", "data"]) {
+    if (normalized.includes(candidate)) return candidate;
+  }
+
+  return (normalized.split(/\s+/)[0] ?? "default").replace(/[^a-z0-9-]/g, "");
 }
 
 function dominantDifferences(exhibit: Exhibit): Array<[DifferenceKind, number]> {

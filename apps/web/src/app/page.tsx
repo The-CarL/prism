@@ -1,5 +1,3 @@
-import { LockKeyhole, MessageSquareText, ShieldCheck } from "lucide-react";
-
 import { GalleryCatalog } from "../components/gallery-catalog";
 import { getExhibits } from "../lib/exhibits";
 import { listPublishedGalleryExhibits } from "../lib/local-gallery";
@@ -17,57 +15,58 @@ export default async function HomePage() {
     <main>
       <section className="intro-band">
         <div className="intro-copy">
-          <p className="eyebrow">Private beta preview</p>
-          <h1>Diff flagship LLM outputs on the same prompt.</h1>
+          <p className="eyebrow">Beta · Read-only</p>
+          <h1>
+            One prompt.
+            <br />
+            Every frontier model.
+            <br />
+            <span className="spectrum-text">See the difference.</span>
+          </h1>
           <p className="lede">
-            Prism is intentionally lean for the MVP: highly curated examples, raw SOTA outputs, and focused analysis of
-            where the models behave differently.
+            A curated gallery of how leading models answer the same question, with the analysis that shows where they
+            diverge.
           </p>
+          <p className="lede lede-muted">Not a leaderboard. No winner. Just the difference.</p>
+          <div className="core-question">
+            Every exhibit asks:
+            <br />
+            <strong>What did the models do differently, and why does it matter?</strong>
+          </div>
         </div>
-        <aside className="account-panel" aria-label="Account status">
-          <div>
-            <p className="panel-label">MVP surface</p>
-            <strong>Curated gallery first</strong>
+        <aside className="model-registry" id="models" aria-label="Model registry">
+          <h2>
+            Model registry <span>expanding</span>
+          </h2>
+          <div className="registry-row-list">
+            {mvpModelSet.map((model) => (
+              <div className={`registry-row provider-${model.provider}`} key={model.provider}>
+                <span className="provider-mark" aria-hidden="true" />
+                <div>
+                  <strong>{model.displayName}</strong>
+                  <span>{model.model}</span>
+                </div>
+                <div className="registry-config">
+                  {model.config.slice(0, 2).map((item) => (
+                    <span key={`${model.provider}-${item.label}`}>
+                      {item.label} {item.value}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
-          <div className="access-row">
-            <LockKeyhole aria-hidden="true" size={18} />
-            <span>Live workbench stays out of the lean launch</span>
-          </div>
-          <div className="access-row">
-            <MessageSquareText aria-hidden="true" size={18} />
-            <span>Feedback credits come after the gallery story lands</span>
-          </div>
-          <div className="access-row">
-            <ShieldCheck aria-hidden="true" size={18} />
-            <span>Examples show model slugs, config, and invocation status</span>
+          <div className="registry-foot">
+            <span className="first-party-badge">first-party</span>
+            <span>invoked directly by Prism · more models on the way</span>
           </div>
         </aside>
-      </section>
 
-      <section className="model-set-band" aria-labelledby="model-set-heading">
-        <div className="section-heading compact">
-          <div>
-            <p className="eyebrow">SOTA target set</p>
-            <h2 id="model-set-heading">First-party model calls for MVP exhibits</h2>
-          </div>
-        </div>
-        <div className="model-set-grid">
-          {mvpModelSet.map((model) => (
-            <article className="model-set-card" key={model.provider}>
-              <div>
-                <span>{model.displayName}</span>
-                <strong>{model.model}</strong>
-              </div>
-              <p>{model.invocationPath}</p>
-              <div className="config-chip-row">
-                {model.config.map((item) => (
-                  <span key={`${model.provider}-${item.label}`}>
-                    {item.label}: {item.value}
-                  </span>
-                ))}
-              </div>
-            </article>
-          ))}
+        <div className="beta-strip">
+          <span className="label">Private beta</span>
+          <span>Curated gallery now. Workbench, BYO keys, feedback credits, and admin publishing are coming next.</span>
+          <span className="beta-strip-spacer" />
+          <span>rough by design</span>
         </div>
       </section>
 
